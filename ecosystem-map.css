@@ -38,11 +38,12 @@
 /* neutralise the page's global label / input rules inside the map */
 #nbm label{display:flex;flex-direction:row;gap:8px;align-items:center;margin:0;font-size:inherit;color:inherit;font-weight:inherit;cursor:pointer}
 #nbm input[type=checkbox]{width:16px;height:16px;padding:0;margin:0;border:0;box-shadow:none;accent-color:var(--nbm-accent);flex:none}
-#nbm[lang=he] h2,#nbm[lang=he] h3{font-family:var(--body,system-ui,sans-serif);font-weight:700}
+#nbm[lang=he] h1,#nbm[lang=he] h2,#nbm[lang=he] h3{font-family:var(--body,system-ui,sans-serif);font-weight:700}
 
 /* header (sits on the page background, like the other sections) */
 #nbm .nbm-hd{display:grid;grid-template-columns:1fr auto;gap:12px 32px;align-items:end;margin-bottom:16px}
-#nbm .nbm-hd h2{margin:6px 0 6px}
+#nbm .nbm-hd h1,#nbm .nbm-hd h2{margin:6px 0 6px}
+#nbm .nbm-hd h1{font-family:var(--display,inherit);font-weight:800;font-size:clamp(30px,4.5vw,44px);line-height:1.05;letter-spacing:-.02em}
 #nbm .nbm-lede{margin:0;color:var(--nbm-muted);max-width:62ch}
 #nbm .nbm-tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
 #nbm .nbm-search{position:relative}

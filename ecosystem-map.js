@@ -8,7 +8,8 @@ const root = document.getElementById("nbm");
 if (!root) return;
 if (!window.d3 || !window.topojson) { root.innerHTML = '<p class="nbm-empty">The map could not load. Please refresh the page.</p>'; return; }
 const d3 = window.d3, topojson = window.topojson;
-const BASE = root.dataset.base || "data/";
+const BASE = root.dataset.base ?? "data/";
+const HTAG = root.dataset.heading === "1" ? "h1" : "h2";   // the map page uses h1; a section inside another page uses h2
 
 /* ---------- UI text ---------- */
 const T = {
@@ -90,7 +91,7 @@ const REGIONS = [
 /* ---------- skeleton ---------- */
 root.innerHTML = `
   <header class="nbm-hd">
-    <div><div class="eyebrow" data-t="eyebrow"></div><h2 id="nbm-title" data-t="title"></h2><p class="nbm-lede" id="nbm-lede"></p></div>
+    <div><div class="eyebrow" data-t="eyebrow"></div><${HTAG} id="nbm-title" data-t="title"></${HTAG}><p class="nbm-lede" id="nbm-lede"></p></div>
     <div class="nbm-tools">
       <div class="nbm-search" role="search">
         <label for="nbm-q" class="nbm-sr" data-t="search"></label>
