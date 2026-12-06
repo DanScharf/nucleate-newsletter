@@ -7,6 +7,7 @@
 <meta name="description" content="Biotech events, opportunities and news for Technion students, from the Nucleate Technion Branch.">
 <meta name="theme-color" content="#10223B">
 <link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="map/ecosystem-map.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Hebrew:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
@@ -111,7 +112,7 @@ footer{color:var(--muted);font-size:13px;padding-block:28px 40px;display:flex;ga
 <body>
 <header class="top"><div class="wrap">
   <a class="brand" href="#"><img src="icon-192.png" alt=""><span>Nucleate<small>TECHNION BRANCH</small></span></a>
-  <nav class="toplinks" aria-label="Sections"><a href="#newsletter">Newsletter</a><a href="#events">Coming up</a><a href="#suggest">Suggest</a></nav>
+  <nav class="toplinks" aria-label="Sections"><a href="#newsletter">Newsletter</a><a href="#events">Coming up</a><a href="#map">Map</a><a href="#suggest">Suggest</a></nav>
   <a class="btn wa" id="joinTop" href="#" target="_blank" rel="noopener">Join on WhatsApp</a>
 </div></header>
 
@@ -137,6 +138,10 @@ footer{color:var(--muted);font-size:13px;padding-block:28px 40px;display:flex;ga
     <div id="upcoming"><div class="empty">Loading…</div></div>
   </section>
 
+  <section class="blk" id="map">
+    <div id="nbm" data-base="data/"><noscript><p class="sub">The ecosystem map needs JavaScript.</p></noscript></div>
+  </section>
+
   <section class="blk" id="suggest">
     <div class="split">
       <div><div class="eyebrow">Suggest</div><h2>Know something we should share?</h2>
@@ -156,7 +161,7 @@ footer{color:var(--muted);font-size:13px;padding-block:28px 40px;display:flex;ga
 
   <div class="join"><div><h3>Get the newsletter every week</h3><p>Join the Nucleate Technion WhatsApp group. Share it with friends who'd want it.</p></div><a class="btn wa" id="joinBand" href="#" target="_blank" rel="noopener">Join on WhatsApp</a></div>
 </main>
-<footer class="wrap"><span>Nucleate – Technion Branch</span><span><a href="#newsletter">Newsletter</a> · <a href="#suggest">Suggest</a> · <a href="./">Team sign-in</a></span></footer>
+<footer class="wrap"><span>Nucleate – Technion Branch</span><span><a href="#newsletter">Newsletter</a> · <a href="#map">Map</a> · <a href="#suggest">Suggest</a> · <a href="./">Team sign-in</a></span></footer>
 
 <script>
 // DNA helix (same drawing as the team site)
@@ -171,6 +176,10 @@ footer{color:var(--muted);font-size:13px;padding-block:28px 40px;display:flex;ga
   function loop(n){ cvs.forEach(c=>draw(c,(n-t0)/1600)); if(!reduce) requestAnimationFrame(loop); } requestAnimationFrame(loop); addEventListener("resize",()=>cvs.forEach(c=>draw(c,0)));
 })();
 </script>
+<!-- Ecosystem map: libraries (pinned versions) + map code. Data lives in data/israel-biotech.json -->
+<script defer src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script defer src="map/ecosystem-map.js"></script>
 <script type="module">
 import { firebaseConfig } from "./firebase-config.js";
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
