@@ -24,7 +24,7 @@ const T = {
     all: n => `All ${n} organisations`, some: (a, n) => `${a} of ${n} organisations`, byName: "Sorted by name", searchFor: q => `Search: "${q}"`,
     none: "No organisations match these filters.", clear: "Clear filters", noLoc: "No location",
     back: "Back to list", field: "Field", location: "Location", staff: "Employees", stage: "Stage", listed: "Listed on", founded: "Founded",
-    certainty: "Location certainty", notMapped: "Not shown on the map", showOnMap: "Show on map",
+    certainty: "Location certainty", notMapped: "Not shown on the map", showOnMap: "Show on map", website: "Company website", linkedin: "LinkedIn", newTab: "opens in a new tab",
     cert: { high: "Verified location", medium: "Likely location", check: "Location to verify", abroad: "Operates outside Israel" },
     orgs: n => `${n} organisations`, area: c => `${c} area`,
     caption: n => `${n} organisations. Click a column heading to sort.`,
@@ -46,7 +46,7 @@ const T = {
     all: n => `כל ${n} הגופים`, some: (a, n) => `${a} גופים מתוך ${n}`, byName: "ממוינים לפי שם", searchFor: q => `חיפוש: "${q}"`,
     none: "אין גופים שמתאימים לסינון הזה.", clear: "ניקוי הסינון", noLoc: "ללא מיקום",
     back: "חזרה לרשימה", field: "תחום", location: "מיקום", staff: "עובדים", stage: "שלב", listed: "נסחרת ב", founded: "שנת הקמה",
-    certainty: "ודאות מיקום", notMapped: "לא ממוקם על המפה", showOnMap: "הצגה על המפה",
+    certainty: "ודאות מיקום", notMapped: "לא ממוקם על המפה", showOnMap: "הצגה על המפה", website: "לאתר החברה", linkedin: "לינקדאין", newTab: "נפתח בלשונית חדשה",
     cert: { high: "מיקום מאומת", medium: "מיקום סביר", check: "מיקום לאימות", abroad: "פועלת מחוץ לישראל" },
     orgs: n => `${n} גופים`, area: c => `${c} והסביבה`,
     caption: n => `${n} גופים, לחיצה על כותרת ממיינת`,
@@ -176,6 +176,15 @@ function swatch(id, px = 14) {
   return `<svg width="${px}" height="${px}" viewBox="${-px / 2} ${-px / 2} ${px} ${px}" aria-hidden="true"><path d="${symPath(id, a)}" fill="${STYLE[id].c}" stroke="var(--nbm-surface)" stroke-width="1"/></svg>`;
 }
 const catLabel = id => CAT[id].label[lang];
+// only http(s) links from the data file are shown
+const safeUrl = u => { try { const x = new URL(u); return /^https?:$/.test(x.protocol) ? x.href : ""; } catch (e) { return ""; } };
+function linksHtml(d) {
+  const ext = (href, label) => `<a href="${esc(href)}" target="_blank" rel="noopener noreferrer">${esc(label)}<span class="nbm-sr"> (${esc(t().newTab)})</span> <span aria-hidden="true">↗</span></a>`;
+  const web = safeUrl(d.url), li = safeUrl(d.linkedin);
+  if (!web && !li) return "";
+  return `<p class="nbm-web">${web ? ext(web, t().website) + ` <span class="nbm-host" dir="ltr">${esc(hostOf(web))}</span>` : ""}${li ? ext(li, t().linkedin) : ""}</p>`;
+}
+const hostOf = u => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch (e) { return ""; } };
 const placeLabel = d => d.place ? d.place[lang] : "";
 
 /* ---------- filtering ---------- */
@@ -260,6 +269,7 @@ function openDetail(id, fly, keepFocus) {
     <h3 id="nbm-dt" dir="auto">${esc(d.name)}</h3>
     <span class="nbm-tag">${swatch(d.cat, 16)}${esc(catLabel(d.cat))}</span>
     ${tx(d, "desc") ? `<p class="nbm-desc">${esc(tx(d, "desc"))}</p>` : ""}
+    ${linksHtml(d)}
     <dl><dt>${esc(t().field)}</dt><dd>${esc(tx(d, "field"))}</dd>${rows.map(r => `<dt>${esc(r[0])}</dt><dd>${esc(r[1])}</dd>`).join("")}
       <dt>${esc(t().certainty)}</dt><dd><span class="nbm-cert ${d.certainty}">${esc(t().cert[d.certainty])}</span></dd></dl>
     ${d.lat != null ? `<button type="button" class="nbm-locate" id="nbm-loc">${esc(t().showOnMap)}</button>` : ""}
@@ -489,7 +499,7 @@ function start() {
     CATS = doc.categories; CAT = Object.fromEntries(CATS.map(c => [c.id, c]));
     ALL = doc.companies.filter(d => STYLE[d.cat]).map((d, i) => ({
       ...d, id: i,
-      _search: norm([d.name, d.he.field, d.en.field, d.he.city, d.en.city, d.he.desc, d.en.desc, d.he.region, d.en.region].join(" | "))
+      _search: norm([d.name, d.he.field, d.en.field, d.he.city, d.en.city, d.he.desc, d.en.desc, d.he.region, d.en.region, d.he.note, d.en.note].join(" | "))
     }));
     st.on = new Set(CATS.map(c => c.id));
     compute(); applyLang();

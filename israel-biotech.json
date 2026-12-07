@@ -89,7 +89,9 @@
    "lat": 32.0853,
    "lon": 34.7818,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://www.tevapharm.com",
+   "linkedin": "https://www.linkedin.com/company/teva-pharmaceuticals/"
   },
   {
    "name": "Kamada",
@@ -127,7 +129,9 @@
    "lat": 31.8928,
    "lon": 34.8113,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://www.kamada.com",
+   "linkedin": "https://www.linkedin.com/company/117855/"
   },
   {
    "name": "Taro Pharmaceutical",
@@ -165,7 +169,8 @@
    "lat": 32.8,
    "lon": 35.05,
    "plat": 32.8,
-   "plon": 35.05
+   "plon": 35.05,
+   "url": "https://www.taro.com"
   },
   {
    "name": "Dexcel Pharma",
@@ -203,7 +208,8 @@
    "lat": 32.507,
    "lon": 34.921,
    "plat": 32.507,
-   "plon": 34.921
+   "plon": 34.921,
+   "url": "https://www.dexcel.com"
   },
   {
    "name": "Rafa Laboratories",
@@ -241,7 +247,8 @@
    "lat": 31.7683,
    "lon": 35.2137,
    "plat": 31.7683,
-   "plon": 35.2137
+   "plon": 35.2137,
+   "url": "https://www.rafa.co.il"
   },
   {
    "name": "Ferring Israel (BTG לשעבר)",
@@ -279,7 +286,8 @@
    "lat": 31.731,
    "lon": 34.746,
    "plat": 31.731,
-   "plon": 34.746
+   "plon": 34.746,
+   "url": "https://www.ferring.com"
   },
   {
    "name": "Omrix Biopharmaceuticals (J&J)",
@@ -355,7 +363,8 @@
    "lat": 32.965,
    "lon": 35.15,
    "plat": 32.965,
-   "plon": 35.15
+   "plon": 35.15,
+   "url": "https://www.sartorius.com"
   },
   {
    "name": "Neuroderm (Mitsubishi Tanabe)",
@@ -393,7 +402,9 @@
    "lat": 31.89469,
    "lon": 34.80887,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://www.neuroderm.com",
+   "linkedin": "https://www.linkedin.com/company/neuroderm/"
   },
   {
    "name": "Sol-Gel Technologies",
@@ -431,7 +442,8 @@
    "lat": 31.93119,
    "lon": 34.79627,
    "plat": 31.9293,
-   "plon": 34.7987
+   "plon": 34.7987,
+   "url": "https://www.sol-gel.com"
   },
   {
    "name": "Mapi Pharma",
@@ -469,7 +481,8 @@
    "lat": 31.92536,
    "lon": 34.79911,
    "plat": 31.9293,
-   "plon": 34.7987
+   "plon": 34.7987,
+   "url": "https://www.mapi-pharma.com"
   },
   {
    "name": "MediWound",
@@ -507,7 +520,8 @@
    "lat": 31.878,
    "lon": 34.739,
    "plat": 31.878,
-   "plon": 34.739
+   "plon": 34.739,
+   "url": "https://www.mediwound.com"
   },
   {
    "name": "Protalix BioTherapeutics",
@@ -545,7 +559,9 @@
    "lat": 32.9171,
    "lon": 35.2953,
    "plat": 32.9171,
-   "plon": 35.2953
+   "plon": 35.2953,
+   "url": "https://protalix.com",
+   "linkedin": "https://www.linkedin.com/company/protalix-biotherapiutics/"
   },
   {
    "name": "Scinai Immunotherapeutics",
@@ -583,7 +599,9 @@
    "lat": 31.77019,
    "lon": 35.21127,
    "plat": 31.7683,
-   "plon": 35.2137
+   "plon": 35.2137,
+   "url": "https://www.scinai.com",
+   "linkedin": "https://www.linkedin.com/company/scinai/"
   },
   {
    "name": "BiolineRx",
@@ -621,7 +639,9 @@
    "lat": 31.898,
    "lon": 35.0104,
    "plat": 31.898,
-   "plon": 35.0104
+   "plon": 35.0104,
+   "url": "https://www.biolinerx.com",
+   "linkedin": "https://www.linkedin.com/company/biolinerx/"
   },
   {
    "name": "RedHill Biopharma",
@@ -659,7 +679,9 @@
    "lat": 32.08719,
    "lon": 34.77936,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://www.redhillbio.com",
+   "linkedin": "https://www.linkedin.com/company/redhill-biopharma/"
   },
   {
    "name": "Can-Fite BioPharma",
@@ -697,7 +719,8 @@
    "lat": 32.084,
    "lon": 34.8878,
    "plat": 32.084,
-   "plon": 34.8878
+   "plon": 34.8878,
+   "url": "https://www.canfite.com"
   },
   {
    "name": "Pluri (Pluristem)",
@@ -735,7 +758,9 @@
    "lat": 32.794,
    "lon": 34.9896,
    "plat": 32.794,
-   "plon": 34.9896
+   "plon": 34.9896,
+   "url": "https://pluri-biotech.com",
+   "linkedin": "https://www.linkedin.com/company/pluri-biotech/"
   },
   {
    "name": "BrainStorm Cell Therapeutics",
@@ -773,7 +798,9 @@
    "lat": 32.08589,
    "lon": 34.88536,
    "plat": 32.084,
-   "plon": 34.8878
+   "plon": 34.8878,
+   "url": "https://brainstorm-cell.com",
+   "linkedin": "https://www.linkedin.com/company/brainstorm-cell-therapeutics/"
   },
   {
    "name": "Enlivex Therapeutics",
@@ -811,7 +838,9 @@
    "lat": 31.93315,
    "lon": 34.80218,
    "plat": 31.9293,
-   "plon": 34.7987
+   "plon": 34.7987,
+   "url": "https://www.enlivex.com",
+   "linkedin": "https://www.linkedin.com/company/enlivex-therapeutics-nasdaq-enlv/"
   },
   {
    "name": "Entera Bio",
@@ -849,7 +878,9 @@
    "lat": 31.76436,
    "lon": 35.21411,
    "plat": 31.7683,
-   "plon": 35.2137
+   "plon": 35.2137,
+   "url": "https://enterabio.com",
+   "linkedin": "https://www.linkedin.com/company/entera-bio/"
   },
   {
    "name": "Oramed Pharmaceuticals",
@@ -887,7 +918,9 @@
    "lat": 31.77215,
    "lon": 35.21717,
    "plat": 31.7683,
-   "plon": 35.2137
+   "plon": 35.2137,
+   "url": "https://oramed.com",
+   "linkedin": "https://www.linkedin.com/company/oramed-pharmaceuticals-inc./"
   },
   {
    "name": "PolyPid",
@@ -925,7 +958,9 @@
    "lat": 32.08006,
    "lon": 34.88821,
    "plat": 32.084,
-   "plon": 34.8878
+   "plon": 34.8878,
+   "url": "https://www.polypid.com",
+   "linkedin": "https://www.linkedin.com/company/polypid/"
   },
   {
    "name": "Chemomab Therapeutics",
@@ -963,7 +998,9 @@
    "lat": 32.08136,
    "lon": 34.78221,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://www.chemomab.com",
+   "linkedin": "https://www.linkedin.com/company/chemoab-ltd/"
   },
   {
    "name": "Purple Biotech",
@@ -1001,7 +1038,9 @@
    "lat": 31.88886,
    "lon": 34.81171,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://purple-biotech.com",
+   "linkedin": "https://www.linkedin.com/company/6758085/"
   },
   {
    "name": "NeuroSense Therapeutics",
@@ -1039,7 +1078,9 @@
    "lat": 32.1624,
    "lon": 34.8447,
    "plat": 32.1624,
-   "plon": 34.8447
+   "plon": 34.8447,
+   "url": "https://neurosense-tx.com",
+   "linkedin": "https://www.linkedin.com/company/neurosense-therapeutics/"
   },
   {
    "name": "Compugen",
@@ -1077,7 +1118,9 @@
    "lat": 32.0158,
    "lon": 34.7874,
    "plat": 32.0158,
-   "plon": 34.7874
+   "plon": 34.7874,
+   "url": "https://www.cgen.com",
+   "linkedin": "https://www.linkedin.com/company/compugen-ltd./"
   },
   {
    "name": "Evogene",
@@ -1115,7 +1158,9 @@
    "lat": 31.89665,
    "lon": 34.81478,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://www.evogene.com",
+   "linkedin": "https://www.linkedin.com/company/evogene/"
   },
   {
    "name": "Biomica (Evogene)",
@@ -1153,7 +1198,8 @@
    "lat": 31.89182,
    "lon": 34.80481,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://www.biomicamed.com"
   },
   {
    "name": "Galmed Pharmaceuticals",
@@ -1191,7 +1237,9 @@
    "lat": 32.0684,
    "lon": 34.8248,
    "plat": 32.0684,
-   "plon": 34.8248
+   "plon": 34.8248,
+   "url": "https://www.galmedpharma.com",
+   "linkedin": "https://www.linkedin.com/company/galmed-medical-research/"
   },
   {
    "name": "Alpha Tau Medical",
@@ -1229,7 +1277,9 @@
    "lat": 31.76732,
    "lon": 35.20721,
    "plat": 31.7683,
-   "plon": 35.2137
+   "plon": 35.2137,
+   "url": "https://www.alphatau.com",
+   "linkedin": "https://www.linkedin.com/company/alphataumedical/"
   },
   {
    "name": "UroGen Pharma",
@@ -1267,7 +1317,9 @@
    "lat": 32.1848,
    "lon": 34.8713,
    "plat": 32.1848,
-   "plon": 34.8713
+   "plon": 34.8713,
+   "url": "https://www.urogen.com",
+   "linkedin": "https://www.linkedin.com/company/urogenpharma/"
   },
   {
    "name": "CollPlant Biotechnologies",
@@ -1305,7 +1357,9 @@
    "lat": 31.88944,
    "lon": 34.81752,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://www.collplant.com",
+   "linkedin": "https://www.linkedin.com/company/collplant/"
   },
   {
    "name": "Bonus BioGroup",
@@ -1343,7 +1397,9 @@
    "lat": 32.79589,
    "lon": 34.98714,
    "plat": 32.794,
-   "plon": 34.9896
+   "plon": 34.9896,
+   "url": "https://bonus-bio.com",
+   "linkedin": "https://www.linkedin.com/company/bonus-biogroup/"
   },
   {
    "name": "Kadimastem",
@@ -1381,7 +1437,9 @@
    "lat": 31.92832,
    "lon": 34.7922,
    "plat": 31.9293,
-   "plon": 34.7987
+   "plon": 34.7987,
+   "url": "https://www.kadimastem.com",
+   "linkedin": "https://www.linkedin.com/company/kadimastem/"
   },
   {
    "name": "Matricelf",
@@ -1419,7 +1477,9 @@
    "lat": 31.92594,
    "lon": 34.80492,
    "plat": 31.9293,
-   "plon": 34.7987
+   "plon": 34.7987,
+   "url": "https://www.matricelf.com",
+   "linkedin": "https://www.linkedin.com/company/matricelf/"
   },
   {
    "name": "Minovia Therapeutics",
@@ -1457,7 +1517,9 @@
    "lat": 32.76,
    "lon": 34.9717,
    "plat": 32.76,
-   "plon": 34.9717
+   "plon": 34.9717,
+   "url": "https://minoviatx.com",
+   "linkedin": "https://www.linkedin.com/company/minoviatherapeutics/"
   },
   {
    "name": "Silexion Therapeutics",
@@ -1495,7 +1557,8 @@
    "lat": 31.89989,
    "lon": 35.00797,
    "plat": 31.898,
-   "plon": 35.0104
+   "plon": 35.0104,
+   "url": "https://silexion.com"
   },
   {
    "name": "Polyrizon",
@@ -1533,7 +1596,8 @@
    "lat": 32.18669,
    "lon": 34.86886,
    "plat": 32.1848,
-   "plon": 34.8713
+   "plon": 34.8713,
+   "url": "https://polyrizon-biotech.com"
   },
   {
    "name": "SciSparc",
@@ -1571,7 +1635,9 @@
    "lat": 32.08915,
    "lon": 34.78528,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://scisparc.com",
+   "linkedin": "https://www.linkedin.com/company/scisparc/"
   },
   {
    "name": "Nextage Therapeutics",
@@ -1685,7 +1751,9 @@
    "lat": 31.89942,
    "lon": 34.8092,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://steakholderfoods.com",
+   "linkedin": "https://www.linkedin.com/company/steakholderfoods/"
   },
   {
    "name": "Wilk Technologies",
@@ -1799,7 +1867,8 @@
    "lat": 31.89552,
    "lon": 34.82006,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://www.neotx.com"
   },
   {
    "name": "1E Therapeutics",
@@ -1837,7 +1906,8 @@
    "lat": 31.89601,
    "lon": 34.80215,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://1etx.com"
   },
   {
    "name": "Starget Pharma",
@@ -1875,7 +1945,8 @@
    "lat": 31.93592,
    "lon": 34.7966,
    "plat": 31.9293,
-   "plon": 34.7987
+   "plon": 34.7987,
+   "url": "https://stargetpharma.com"
   },
   {
    "name": "Biolojic Design",
@@ -1913,7 +1984,9 @@
    "lat": 31.88478,
    "lon": 34.81572,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://biolojic.com",
+   "linkedin": "https://www.linkedin.com/company/biolojic-design-ltd/"
   },
   {
    "name": "KAHR Medical",
@@ -1951,7 +2024,8 @@
    "lat": 31.76494,
    "lon": 35.21991,
    "plat": 31.7683,
-   "plon": 35.2137
+   "plon": 35.2137,
+   "url": "https://www.kahrbio.com"
   },
   {
    "name": "SpliSense",
@@ -1989,7 +2063,9 @@
    "lat": 31.77492,
    "lon": 35.21161,
    "plat": 31.7683,
-   "plon": 35.2137
+   "plon": 35.2137,
+   "url": "https://www.splisense.com",
+   "linkedin": "https://www.linkedin.com/company/splisenseltd/"
   },
   {
    "name": "Atox Bio",
@@ -2027,7 +2103,8 @@
    "lat": 31.92273,
    "lon": 34.79468,
    "plat": 31.9293,
-   "plon": 34.7987
+   "plon": 34.7987,
+   "url": "https://www.atoxbio.com"
   },
   {
    "name": "Syremis Therapeutics",
@@ -2065,7 +2142,9 @@
    "lat": 32.09192,
    "lon": 34.7797,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://syremis.com",
+   "linkedin": "https://www.linkedin.com/company/syremis-therapeutics/"
   },
   {
    "name": "Undecimal Bio",
@@ -2103,7 +2182,8 @@
    "lat": 32.07873,
    "lon": 34.77777,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://undecimal.bio"
   },
   {
    "name": "Cassidy Bio",
@@ -2141,7 +2221,8 @@
    "lat": 31.76173,
    "lon": 35.20968,
    "plat": 31.7683,
-   "plon": 35.2137
+   "plon": 35.2137,
+   "url": "https://www.cassidybio.com"
   },
   {
    "name": "caVos Biotherapeutics",
@@ -2179,7 +2260,8 @@
    "lat": 31.77102,
    "lon": 35.22245,
    "plat": 31.7683,
-   "plon": 35.2137
+   "plon": 35.2137,
+   "url": "https://www.cavosbio.com"
   },
   {
    "name": "BAIBYS",
@@ -2217,7 +2299,8 @@
    "lat": 32.07029,
    "lon": 34.82236,
    "plat": 32.0684,
-   "plon": 34.8248
+   "plon": 34.8248,
+   "url": "https://www.baibys.com"
   },
   {
    "name": "Mana.bio",
@@ -2255,7 +2338,9 @@
    "lat": 32.08802,
    "lon": 34.79058,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://www.mana.bio",
+   "linkedin": "https://www.linkedin.com/company/mana-bio/"
   },
   {
    "name": "Remepy",
@@ -2293,7 +2378,9 @@
    "lat": 32.06446,
    "lon": 34.82521,
    "plat": 32.0684,
-   "plon": 34.8248
+   "plon": 34.8248,
+   "url": "https://www.remepy.com",
+   "linkedin": "https://www.linkedin.com/company/remepy/"
   },
   {
    "name": "ImmunoBrain Checkpoint",
@@ -2331,7 +2418,9 @@
    "lat": 31.93202,
    "lon": 34.80747,
    "plat": 31.9293,
-   "plon": 34.7987
+   "plon": 34.7987,
+   "url": "https://www.immunobrain.com",
+   "linkedin": "https://www.linkedin.com/company/immunobrain/"
   },
   {
    "name": "Edity Therapeutics",
@@ -2369,7 +2458,9 @@
    "lat": 31.90166,
    "lon": 34.81457,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://www.edity-tx.com",
+   "linkedin": "https://www.linkedin.com/company/edity-therapeutics/"
   },
   {
    "name": "Cellyrix Therapeutics",
@@ -2407,7 +2498,8 @@
    "lat": 31.88794,
    "lon": 34.80142,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://www.cellyrix.com"
   },
   {
    "name": "TenAces Biosciences",
@@ -2483,7 +2575,8 @@
    "lat": 31.90137,
    "lon": 34.8042,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://denovai.com"
   },
   {
    "name": "Renasis Bio",
@@ -2597,7 +2690,8 @@
    "lat": 31.77151,
    "lon": 35.20457,
    "plat": 31.7683,
-   "plon": 35.2137
+   "plon": 35.2137,
+   "url": "https://pepticom.com"
   },
   {
    "name": "Accellta",
@@ -2635,7 +2729,8 @@
    "lat": 32.79006,
    "lon": 34.99001,
    "plat": 32.794,
-   "plon": 34.9896
+   "plon": 34.9896,
+   "url": "https://www.accellta.com"
   },
   {
    "name": "BioSight",
@@ -2673,7 +2768,8 @@
    "lat": 31.99,
    "lon": 34.91,
    "plat": 31.99,
-   "plon": 34.91
+   "plon": 34.91,
+   "url": "https://www.biosight-pharma.com"
   },
   {
    "name": "Orasis Pharmaceuticals",
@@ -2711,7 +2807,9 @@
    "lat": 32.15846,
    "lon": 34.84511,
    "plat": 32.1624,
-   "plon": 34.8447
+   "plon": 34.8447,
+   "url": "https://orasis-pharma.com",
+   "linkedin": "https://www.linkedin.com/company/orasis-pharmaceuticals/"
   },
   {
    "name": "Azura Ophthalmics",
@@ -2749,7 +2847,9 @@
    "lat": 32.08851,
    "lon": 34.77264,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://azuraophthalmics.com",
+   "linkedin": "https://www.linkedin.com/company/azura-ophthalmics-limited/"
   },
   {
    "name": "Betalin Therapeutics",
@@ -2787,7 +2887,8 @@
    "lat": 31.76028,
    "lon": 35.21811,
    "plat": 31.7683,
-   "plon": 35.2137
+   "plon": 35.2137,
+   "url": "https://betalintherapeutics.com"
   },
   {
    "name": "TargetGene Biotechnologies",
@@ -2863,7 +2964,8 @@
    "lat": 31.88442,
    "lon": 34.82122,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://mybiotics-pharma.com"
   },
   {
    "name": "PreciseBio",
@@ -2901,7 +3003,8 @@
    "lat": 31.89406,
    "lon": 35.01081,
    "plat": 31.898,
-   "plon": 35.0104
+   "plon": 35.0104,
+   "url": "https://www.precise-bio.com"
   },
   {
    "name": "Immunai",
@@ -2939,7 +3042,9 @@
    "lat": 32.07728,
    "lon": 34.78623,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://www.immunai.com",
+   "linkedin": "https://www.linkedin.com/company/immunai/"
   },
   {
    "name": "CytoReason",
@@ -2977,7 +3082,8 @@
    "lat": 32.09416,
    "lon": 34.78508,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://www.cytoreason.com"
   },
   {
    "name": "Quris-AI",
@@ -3015,7 +3121,9 @@
    "lat": 32.08044,
    "lon": 34.7719,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://quris.ai",
+   "linkedin": "https://www.linkedin.com/company/quris-ai/"
   },
   {
    "name": "QuantHealth",
@@ -3053,7 +3161,9 @@
    "lat": 32.08313,
    "lon": 34.79344,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://www.quanthealth.ai",
+   "linkedin": "https://www.linkedin.com/company/quanthealthlabs/"
   },
   {
    "name": "Scala Biodesign",
@@ -3091,7 +3201,8 @@
    "lat": 32.09387,
    "lon": 34.77469,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://www.scala-bio.com"
   },
   {
    "name": "Converge Bio",
@@ -3129,7 +3240,9 @@
    "lat": 32.07455,
    "lon": 34.78015,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://www.converge-bio.com",
+   "linkedin": "https://www.linkedin.com/company/converge-bio/"
   },
   {
    "name": "Protai",
@@ -3167,7 +3280,8 @@
    "lat": 32.07225,
    "lon": 34.82828,
    "plat": 32.0684,
-   "plon": 34.8248
+   "plon": 34.8248,
+   "url": "https://www.protai.bio"
   },
   {
    "name": "Promise Bio",
@@ -3205,7 +3319,8 @@
    "lat": 32.09252,
    "lon": 34.79191,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://www.promise.bio"
   },
   {
    "name": "Pangea Biomed",
@@ -3243,7 +3358,9 @@
    "lat": 32.08578,
    "lon": 34.76819,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://www.pangeabiomed.com",
+   "linkedin": "https://www.linkedin.com/company/pangea-biomed/"
   },
   {
    "name": "Nucleai",
@@ -3281,7 +3398,9 @@
    "lat": 32.07692,
    "lon": 34.79174,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://www.nucleai.ai",
+   "linkedin": "https://www.linkedin.com/company/nucleai-ai/"
   },
   {
    "name": "Imagene AI",
@@ -3319,7 +3438,9 @@
    "lat": 32.09749,
    "lon": 34.78114,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://imagene-ai.com",
+   "linkedin": "https://www.linkedin.com/company/imagene-ai/"
   },
   {
    "name": "Genoox (Franklin)",
@@ -3357,7 +3478,8 @@
    "lat": 32.07569,
    "lon": 34.77233,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://franklin.genoox.com"
   },
   {
    "name": "Illumina Israel (Emedgene)",
@@ -3395,7 +3517,8 @@
    "lat": 32.08701,
    "lon": 34.79681,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://emedgene.com"
   },
   {
    "name": "Ultima Genomics Israel",
@@ -3433,7 +3556,9 @@
    "lat": 31.90499,
    "lon": 34.81064,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://www.ultimagenomics.com",
+   "linkedin": "https://www.linkedin.com/company/ultimagenomics/"
   },
   {
    "name": "Alvox Bio",
@@ -3471,7 +3596,8 @@
    "lat": 32.659,
    "lon": 35.105,
    "plat": 32.659,
-   "plon": 35.105
+   "plon": 35.105,
+   "url": "https://www.alvoxbio.com"
   },
   {
    "name": "Alagene",
@@ -3547,7 +3673,9 @@
    "lat": 31.89451,
    "lon": 34.82628,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://www.enzymit.com",
+   "linkedin": "https://www.linkedin.com/company/enzymit/"
   },
   {
    "name": "MeMed",
@@ -3585,7 +3713,9 @@
    "lat": 32.76189,
    "lon": 34.96924,
    "plat": 32.76,
-   "plon": 34.9717
+   "plon": 34.9717,
+   "url": "https://www.me-med.com",
+   "linkedin": "https://www.linkedin.com/company/memed-dx/"
   },
   {
    "name": "Nucleix",
@@ -3623,7 +3753,9 @@
    "lat": 31.9003,
    "lon": 34.7986,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://www.nucleix.com",
+   "linkedin": "https://www.linkedin.com/company/nucleix-ltd-/"
   },
   {
    "name": "MetaSight Diagnostics (Guardant)",
@@ -3661,7 +3793,8 @@
    "lat": 31.8797,
    "lon": 34.81477,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://www.guardanthealth.com"
   },
   {
    "name": "Sight Diagnostics",
@@ -3699,7 +3832,9 @@
    "lat": 32.0928,
    "lon": 34.76908,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://sightdx.com",
+   "linkedin": "https://www.linkedin.com/company/sight-diagnostics/"
   },
   {
    "name": "Scopio Labs",
@@ -3737,7 +3872,9 @@
    "lat": 32.0722,
    "lon": 34.78528,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://scopiolabs.com",
+   "linkedin": "https://www.linkedin.com/company/scopio-labs/"
   },
   {
    "name": "Ibex Medical Analytics",
@@ -3775,7 +3912,9 @@
    "lat": 32.0972,
    "lon": 34.78985,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://ibex-ai.com",
+   "linkedin": "https://www.linkedin.com/company/ibexmedicalanalytics/"
   },
   {
    "name": "Savicell",
@@ -3813,7 +3952,8 @@
    "lat": 32.79785,
    "lon": 34.99311,
    "plat": 32.794,
-   "plon": 34.9896
+   "plon": 34.9896,
+   "url": "https://www.savicell.com"
   },
   {
    "name": "Hy Laboratories",
@@ -3851,7 +3991,9 @@
    "lat": 31.9047,
    "lon": 34.81933,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://www.hylabs.co.il",
+   "linkedin": "https://www.linkedin.com/company/hylabs-hy-laboratories-ltd/"
   },
   {
    "name": "Bio-View",
@@ -3889,7 +4031,9 @@
    "lat": 31.88855,
    "lon": 34.79559,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://www.bioview.com",
+   "linkedin": "https://www.linkedin.com/company/bioview2020/"
   },
   {
    "name": "SpotItEarly",
@@ -3927,7 +4071,8 @@
    "lat": 32.08105,
    "lon": 34.76606,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://www.spotitearly.com"
   },
   {
    "name": "Pharmaseed",
@@ -3965,7 +4110,9 @@
    "lat": 31.93251,
    "lon": 34.78955,
    "plat": 31.9293,
-   "plon": 34.7987
+   "plon": 34.7987,
+   "url": "https://www.pharmaseedltd.com",
+   "linkedin": "https://www.linkedin.com/company/pharmaseedltd/"
   },
   {
    "name": "AION Labs",
@@ -4003,7 +4150,9 @@
    "lat": 31.88681,
    "lon": 34.82656,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://aionlabs.com",
+   "linkedin": "https://www.linkedin.com/company/aion-labs/"
   },
   {
    "name": "FutuRx",
@@ -4041,7 +4190,8 @@
    "lat": 31.92128,
    "lon": 34.80312,
    "plat": 31.9293,
-   "plon": 34.7987
+   "plon": 34.7987,
+   "url": "https://www.futurx.co.il"
   },
   {
    "name": "YDLabs",
@@ -4117,7 +4267,9 @@
    "lat": 31.90622,
    "lon": 34.80468,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://aleph-farms.com",
+   "linkedin": "https://www.linkedin.com/company/aleph-farms/"
   },
   {
    "name": "SuperMeat",
@@ -4155,7 +4307,9 @@
    "lat": 31.93816,
    "lon": 34.80198,
    "plat": 31.9293,
-   "plon": 34.7987
+   "plon": 34.7987,
+   "url": "https://supermeat.com",
+   "linkedin": "https://www.linkedin.com/company/10841889/"
   },
   {
    "name": "Remilk",
@@ -4193,7 +4347,9 @@
    "lat": 31.92444,
    "lon": 34.78881,
    "plat": 31.9293,
-   "plon": 34.7987
+   "plon": 34.7987,
+   "url": "https://www.remilk.com",
+   "linkedin": "https://www.linkedin.com/company/remilk/"
   },
   {
    "name": "Imagindairy",
@@ -4231,7 +4387,9 @@
    "lat": 32.75606,
    "lon": 34.97211,
    "plat": 32.76,
-   "plon": 34.9717
+   "plon": 34.9717,
+   "url": "https://www.imagindairy.com",
+   "linkedin": "https://www.linkedin.com/company/imagindairy-ltd/"
   },
   {
    "name": "Forsea Foods",
@@ -4269,7 +4427,8 @@
    "lat": 31.87886,
    "lon": 34.80539,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://forseafoods.com"
   },
   {
    "name": "Wanda Fish",
@@ -4307,7 +4466,8 @@
    "lat": 32.07931,
    "lon": 34.7971,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://www.wandafish.com"
   },
   {
    "name": "Ever After Foods",
@@ -4345,7 +4505,8 @@
    "lat": 32.79302,
    "lon": 34.98304,
    "plat": 32.794,
-   "plon": 34.9896
+   "plon": 34.9896,
+   "url": "https://everafterfoods.com"
   },
   {
    "name": "Phytolon",
@@ -4383,7 +4544,9 @@
    "lat": 32.66089,
    "lon": 35.10255,
    "plat": 32.659,
-   "plon": 35.105
+   "plon": 35.105,
+   "url": "https://www.phytolon.com",
+   "linkedin": "https://www.linkedin.com/company/phytolon/"
   },
   {
    "name": "PoLoPo",
@@ -4421,7 +4584,8 @@
    "lat": 31.92713,
    "lon": 34.81032,
    "plat": 31.9293,
-   "plon": 34.7987
+   "plon": 34.7987,
+   "url": "https://www.polopo.tech"
   },
   {
    "name": "BioBetter",
@@ -4459,7 +4623,9 @@
    "lat": 33.207,
    "lon": 35.57,
    "plat": 33.207,
-   "plon": 35.57
+   "plon": 35.57,
+   "url": "https://biobetter.bio",
+   "linkedin": "https://www.linkedin.com/company/biobetter/"
   },
   {
    "name": "Redefine Meat",
@@ -4497,7 +4663,9 @@
    "lat": 31.89981,
    "lon": 34.82702,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://www.redefinemeat.com",
+   "linkedin": "https://www.linkedin.com/company/redefinemeat/"
   },
   {
    "name": "Seevix Material Sciences",
@@ -4535,7 +4703,8 @@
    "lat": 31.77716,
    "lon": 35.21697,
    "plat": 31.7683,
-   "plon": 35.2137
+   "plon": 35.2137,
+   "url": "https://www.seevix.com"
   },
   {
    "name": "Melodea",
@@ -4573,7 +4742,9 @@
    "lat": 31.89671,
    "lon": 34.79383,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://www.melodea.eu",
+   "linkedin": "https://www.linkedin.com/company/melodea-bio/"
   },
   {
    "name": "Polygreen",
@@ -4611,7 +4782,8 @@
    "lat": 33.005,
    "lon": 35.098,
    "plat": 33.005,
-   "plon": 35.098
+   "plon": 35.098,
+   "url": "https://www.polygreen-group.com"
   },
   {
    "name": "Solutum",
@@ -4649,7 +4821,9 @@
    "lat": 32.09872,
    "lon": 34.77517,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://www.solutum.co",
+   "linkedin": "https://www.linkedin.com/company/19138464/"
   },
   {
    "name": "Algalife",
@@ -4725,7 +4899,9 @@
    "lat": 31.93787,
    "lon": 34.7916,
    "plat": 31.9293,
-   "plon": 34.7987
+   "plon": 34.7987,
+   "url": "https://amorphical.com",
+   "linkedin": "https://www.linkedin.com/company/amorphical/"
   },
   {
    "name": "Equinom",
@@ -4763,7 +4939,8 @@
    "lat": 31.865,
    "lon": 34.8,
    "plat": 31.865,
-   "plon": 34.8
+   "plon": 34.8,
+   "url": "https://www.equi-nom.com"
   },
   {
    "name": "BioBee",
@@ -4801,7 +4978,9 @@
    "lat": 32.443,
    "lon": 35.515,
    "plat": 32.443,
-   "plon": 35.515
+   "plon": 35.515,
+   "url": "https://www.biobee.com",
+   "linkedin": "https://www.linkedin.com/company/biobee-sde-eliyahu-ltd-/"
   },
   {
    "name": "NRGene",
@@ -4839,7 +5018,9 @@
    "lat": 31.91855,
    "lon": 34.79706,
    "plat": 31.9293,
-   "plon": 34.7987
+   "plon": 34.7987,
+   "url": "https://www.nrgene.com",
+   "linkedin": "https://www.linkedin.com/company/nrgene-ltd/"
   },
   {
    "name": "TransAlgae",
@@ -4877,7 +5058,8 @@
    "lat": 31.87969,
    "lon": 34.82123,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://www.transalgae.com"
   },
   {
    "name": "Eleven Therapeutics",
@@ -4915,7 +5097,8 @@
    "lat": 32.07136,
    "lon": 34.77588,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://www.eleventx.com"
   },
   {
    "name": "Clexio Biosciences",
@@ -4953,7 +5136,8 @@
    "lat": 32.659,
    "lon": 35.105,
    "plat": 32.659,
-   "plon": 35.105
+   "plon": 35.105,
+   "url": "https://www.clexio.com"
   },
   {
    "name": "Renewal Bio",
@@ -4991,7 +5175,8 @@
    "lat": 31.90841,
    "lon": 34.81446,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://www.renewal.bio"
   },
   {
    "name": "SLAM BioTherapeutics",
@@ -5097,7 +5282,8 @@
    "lat": 32.2133,
    "lon": 34.9183,
    "plat": 32.2133,
-   "plon": 34.9183
+   "plon": 34.9183,
+   "url": "https://www.gnomica.com"
   },
   {
    "name": "Baccine",
@@ -5135,7 +5321,8 @@
    "lat": 31.89145,
    "lon": 34.83046,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://baccine.tech"
   },
   {
    "name": "Velakor",
@@ -5203,7 +5390,8 @@
    "lat": 32.65506,
    "lon": 35.10541,
    "plat": 32.659,
-   "plon": 35.105
+   "plon": 35.105,
+   "url": "https://www.metabocure.com"
   },
   {
    "name": "Epivision",
@@ -5271,7 +5459,8 @@
    "lat": 32.0807,
    "lon": 34.8338,
    "plat": 32.0807,
-   "plon": 34.8338
+   "plon": 34.8338,
+   "url": "https://www.cliseq.com"
   },
   {
    "name": "Tracells",
@@ -5309,7 +5498,8 @@
    "lat": 32.66285,
    "lon": 35.10851,
    "plat": 32.659,
-   "plon": 35.105
+   "plon": 35.105,
+   "url": "https://www.tracells.com"
   },
   {
    "name": "Pheno.AI",
@@ -5347,7 +5537,8 @@
    "lat": 32.09231,
    "lon": 34.79756,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://pheno.ai"
   },
   {
    "name": "ImPact Biotech",
@@ -5461,7 +5652,8 @@
    "lat": 31.7997,
    "lon": 35.15,
    "plat": 31.7997,
-   "plon": 35.15
+   "plon": 35.15,
+   "url": "https://www.immunitypharma.com"
   },
   {
    "name": "Cell Source",
@@ -5499,7 +5691,8 @@
    "lat": 32.08921,
    "lon": 34.7643,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://www.cell-source.com"
   },
   {
    "name": "Curesponse",
@@ -5537,7 +5730,8 @@
    "lat": 31.90496,
    "lon": 34.79805,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://curesponse.com"
   },
   {
    "name": "IDEA Bio-Medical",
@@ -5575,7 +5769,9 @@
    "lat": 31.876,
    "lon": 34.81139,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://www.idea-bio.com",
+   "linkedin": "https://www.linkedin.com/company/1776549/"
   },
   {
    "name": "Sequentify",
@@ -5613,7 +5809,9 @@
    "lat": 31.90541,
    "lon": 34.82478,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://www.sequentify.com",
+   "linkedin": "https://www.linkedin.com/company/sequentify/"
   },
   {
    "name": "Xinteza",
@@ -5651,7 +5849,9 @@
    "lat": 32.07219,
    "lon": 34.79175,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://www.xinteza.com",
+   "linkedin": "https://www.linkedin.com/company/xinteza/"
   },
   {
    "name": "ProFuse Technology",
@@ -5727,7 +5927,9 @@
    "lat": 31.89121,
    "lon": 34.79106,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://newmoofoods.com",
+   "linkedin": "https://www.linkedin.com/company/imagene-foods/"
   },
   {
    "name": "HarvestR Technologies",
@@ -5803,7 +6005,9 @@
    "lat": 31.88223,
    "lon": 34.8277,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://www.ecophage.com",
+   "linkedin": "https://www.linkedin.com/company/ecophage/"
   },
   {
    "name": "ClimateCrop",
@@ -5879,7 +6083,9 @@
    "lat": 32.065,
    "lon": 34.95,
    "plat": 32.065,
-   "plon": 34.95
+   "plon": 34.95,
+   "url": "https://www.freezem.com",
+   "linkedin": "https://www.linkedin.com/company/freezem/"
   },
   {
    "name": "Proclara Biosciences",
@@ -5977,7 +6183,9 @@
    "lat": 32.79064,
    "lon": 34.99588,
    "plat": 32.794,
-   "plon": 34.9896
+   "plon": 34.9896,
+   "url": "https://nurexone.com",
+   "linkedin": "https://www.linkedin.com/company/nurexone-biologic/"
   },
   {
    "name": "SynVaccine",
@@ -6015,7 +6223,8 @@
    "lat": 32.10091,
    "lon": 34.78497,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://www.synvaccine.com"
   },
   {
    "name": "JaxBio",
@@ -6053,7 +6262,9 @@
    "lat": 32.3215,
    "lon": 34.8532,
    "plat": 32.3215,
-   "plon": 34.8532
+   "plon": 34.8532,
+   "url": "https://www.jaxbio.com",
+   "linkedin": "https://www.linkedin.com/company/jaxbiotechnologies/"
   },
   {
    "name": "ART BioScience",
@@ -6129,7 +6340,8 @@
    "lat": 32.32339,
    "lon": 34.85076,
    "plat": 32.3215,
-   "plon": 34.8532
+   "plon": 34.8532,
+   "url": "https://www.trobix.bio"
   },
   {
    "name": "QR Genetics",
@@ -6167,7 +6379,8 @@
    "lat": 32.07545,
    "lon": 34.76679,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://www.qrgenetics.com"
   },
   {
    "name": "Bsense Bio Therapeutics",
@@ -6281,7 +6494,9 @@
    "lat": 32.8622,
    "lon": 35.2306,
    "plat": 32.8622,
-   "plon": 35.2306
+   "plon": 35.2306,
+   "url": "https://www.galimedix.com",
+   "linkedin": "https://www.linkedin.com/company/galimedix-therapeutics-inc/"
   },
   {
    "name": "OncoDecipher",
@@ -6417,7 +6632,8 @@
    "lat": 31.9368,
    "lon": 34.786,
    "plat": 31.9293,
-   "plon": 34.7987
+   "plon": 34.7987,
+   "url": "https://www.selenetx.com"
   },
   {
    "name": "MNDL Bio",
@@ -6455,7 +6671,9 @@
    "lat": 32.08395,
    "lon": 34.801,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://www.mndl.bio",
+   "linkedin": "https://www.linkedin.com/company/mndl-bio/"
   },
   {
    "name": "Meatosis",
@@ -6531,7 +6749,9 @@
    "lat": 32.2547,
    "lon": 34.9178,
    "plat": 32.2547,
-   "plon": 34.9178
+   "plon": 34.9178,
+   "url": "https://www.hellolembas.com",
+   "linkedin": "https://www.linkedin.com/company/hellolembas/"
   },
   {
    "name": "Qortein",
@@ -6569,7 +6789,8 @@
    "lat": 31.39479,
    "lon": 34.75198,
    "plat": 31.3929,
-   "plon": 34.7544
+   "plon": 34.7544,
+   "url": "https://www.qortein.com"
   },
   {
    "name": "IdentifAI Genetics",
@@ -6645,7 +6866,9 @@
    "lat": 32.01769,
    "lon": 34.78496,
    "plat": 32.0158,
-   "plon": 34.7874
+   "plon": 34.7874,
+   "url": "https://netagenomix.com",
+   "linkedin": "https://www.linkedin.com/company/netagenomix/"
   },
   {
    "name": "Genesea",
@@ -6759,7 +6982,8 @@
    "lat": 31.9162,
    "lon": 34.80217,
    "plat": 31.9293,
-   "plon": 34.7987
+   "plon": 34.7987,
+   "url": "https://www.rnable.com"
   },
   {
    "name": "Renovaris",
@@ -6835,7 +7059,8 @@
    "lat": 31.951,
    "lon": 34.895,
    "plat": 31.951,
-   "plon": 34.895
+   "plon": 34.895,
+   "url": "https://www.prudentix.com"
   },
   {
    "name": "Ayana Pharma",
@@ -6873,7 +7098,8 @@
    "lat": 31.76613,
    "lon": 35.2253,
    "plat": 31.7683,
-   "plon": 35.2137
+   "plon": 35.2137,
+   "url": "https://www.ayanapharma.com"
   },
   {
    "name": "ATED Therapeutics",
@@ -7017,7 +7243,8 @@
    "lat": 31.75755,
    "lon": 35.21206,
    "plat": 31.7683,
-   "plon": 35.2137
+   "plon": 35.2137,
+   "url": "https://www.granalix.com"
   },
   {
    "name": "Moebius Medical",
@@ -7245,7 +7472,9 @@
    "lat": 31.9412,
    "lon": 34.80674,
    "plat": 31.9293,
-   "plon": 34.7987
+   "plon": 34.7987,
+   "url": "https://www.orvidapharma.com",
+   "linkedin": "https://www.linkedin.com/company/orvida/"
   },
   {
    "name": "Potentia",
@@ -7321,7 +7550,9 @@
    "lat": 32.80062,
    "lon": 34.98748,
    "plat": 32.794,
-   "plon": 34.9896
+   "plon": 34.9896,
+   "url": "https://www.novocure.com",
+   "linkedin": "https://www.linkedin.com/company/novocure-inc/"
   },
   {
    "name": "Foresee Genomics",
@@ -7359,7 +7590,8 @@
    "lat": 32.78743,
    "lon": 34.98554,
    "plat": 32.794,
-   "plon": 34.9896
+   "plon": 34.9896,
+   "url": "https://www.foreseegenomics.com"
   },
   {
    "name": "I-Derm Pharma",
@@ -7435,7 +7667,9 @@
    "lat": 32.518,
    "lon": 34.945,
    "plat": 32.518,
-   "plon": 34.945
+   "plon": 34.945,
+   "url": "https://www.oncohost.com",
+   "linkedin": "https://www.linkedin.com/company/oncohost/"
   },
   {
    "name": "Nectin Therapeutics",
@@ -7473,7 +7707,8 @@
    "lat": 31.77552,
    "lon": 35.22377,
    "plat": 31.7683,
-   "plon": 35.2137
+   "plon": 35.2137,
+   "url": "https://www.nectintx.com"
   },
   {
    "name": "NanoGhost",
@@ -7494,7 +7729,7 @@
     "city": "נתניה",
     "region": "שרון",
     "stage": "פרה-קלינית",
-    "note": "מבוסס מחקר מהטכניון"
+    "note": "מבוסס מחקר מהטכניון; מייסדת: פרופ' מרסל מחלוף"
    },
    "en": {
     "field": "Drug delivery",
@@ -7502,7 +7737,7 @@
     "city": "Netanya",
     "region": "Sharon",
     "stage": "Preclinical",
-    "note": "Based on Technion research"
+    "note": "Based on Technion research; founder: Prof. Marcelle Machluf"
    },
    "place": {
     "he": "נתניה",
@@ -7511,7 +7746,48 @@
    "lat": 32.32535,
    "lon": 34.85669,
    "plat": 32.3215,
-   "plon": 34.8532
+   "plon": 34.8532,
+   "url": "https://www.nano-ghost.com",
+   "linkedin": "https://www.linkedin.com/company/80018810/"
+  },
+  {
+   "name": "Meatafora",
+   "cat": "food",
+   "size": {
+    "he": "1-10",
+    "en": "1-10"
+   },
+   "founded": "2021",
+   "certainty": "high",
+   "exchange": {
+    "he": "",
+    "en": ""
+   },
+   "he": {
+    "field": "פודטק – בשר מתורבת",
+    "desc": "בשר מתורבת שגדל על נשאים אכילים מחלבונים ושומן צמחיים",
+    "city": "נתניה",
+    "region": "שרון",
+    "stage": "סיד",
+    "note": "ספין-אוף של הטכניון; מייסדת: פרופ' מרסל מחלוף"
+   },
+   "en": {
+    "field": "Foodtech – Cultivated meat",
+    "desc": "Cultivated meat grown on edible carriers made from plant proteins and fat",
+    "city": "Netanya",
+    "region": "Sharon",
+    "stage": "Seed",
+    "note": "Technion spin-off; founder: Prof. Marcelle Machluf"
+   },
+   "place": {
+    "he": "נתניה",
+    "en": "Netanya"
+   },
+   "lat": 32.2905,
+   "lon": 34.8615,
+   "plat": 32.3215,
+   "plon": 34.8532,
+   "url": "https://www.meatafora.com"
   },
   {
    "name": "Senseera",
@@ -7587,7 +7863,8 @@
    "lat": 31.92505,
    "lon": 34.78298,
    "plat": 31.9293,
-   "plon": 34.7987
+   "plon": 34.7987,
+   "url": "https://teracyte.ai"
   },
   {
    "name": "Tissue Dynamics",
@@ -7625,7 +7902,9 @@
    "lat": 31.89759,
    "lon": 34.83191,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://www.tissuedynamics.com",
+   "linkedin": "https://www.linkedin.com/company/tissuedynamics/"
   },
   {
    "name": "New Phase",
@@ -7663,7 +7942,9 @@
    "lat": 32.08785,
    "lon": 34.89128,
    "plat": 32.084,
-   "plon": 34.8878
+   "plon": 34.8878,
+   "url": "https://www.newphase.co.il",
+   "linkedin": "https://www.linkedin.com/company/new-phase-ltd-co/"
   },
   {
    "name": "Rekah Pharmaceutical",
@@ -7701,7 +7982,9 @@
    "lat": 32.01186,
    "lon": 34.78781,
    "plat": 32.0158,
-   "plon": 34.7874
+   "plon": 34.7874,
+   "url": "https://www.rekah.co.il",
+   "linkedin": "https://www.linkedin.com/company/rekah-pharmaceutical-industries/"
   },
   {
    "name": "InterCure",
@@ -7739,7 +8022,8 @@
    "lat": 32.16625,
    "lon": 34.84819,
    "plat": 32.1624,
-   "plon": 34.8447
+   "plon": 34.8447,
+   "url": "https://intercure.co"
   },
   {
    "name": "Psyrex CNS Bio-Tech",
@@ -7853,7 +8137,9 @@
    "lat": 32.18086,
    "lon": 34.87171,
    "plat": 32.1848,
-   "plon": 34.8713
+   "plon": 34.8713,
+   "url": "https://www.plantarcbio.com",
+   "linkedin": "https://www.linkedin.com/company/plantarcbio/"
   },
   {
    "name": "Grace Breeding",
@@ -7891,7 +8177,8 @@
    "lat": 31.90119,
    "lon": 34.79206,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://gracebreeding.com"
   },
   {
    "name": "XTL Biopharmaceuticals",
@@ -7929,7 +8216,8 @@
    "lat": 32.16142,
    "lon": 34.83819,
    "plat": 32.1624,
-   "plon": 34.8447
+   "plon": 34.8447,
+   "url": "https://www.xtlbio.com"
   },
   {
    "name": "Clal Biotechnology Industries",
@@ -7967,7 +8255,8 @@
    "lat": 32.09009,
    "lon": 34.80246,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://www.cbi.co.il"
   },
   {
    "name": "Hadasit Bio-Holdings",
@@ -8081,7 +8370,8 @@
    "lat": 31.78049,
    "lon": 35.21304,
    "plat": 31.7683,
-   "plon": 35.2137
+   "plon": 35.2137,
+   "url": "https://emris-pharma.com"
   },
   {
    "name": "RDD Pharma",
@@ -8157,7 +8447,8 @@
    "lat": 32.1027,
    "lon": 34.79016,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://www.ukko.us"
   },
   {
    "name": "Vidac Pharma",
@@ -8195,7 +8486,9 @@
    "lat": 31.92331,
    "lon": 34.81397,
    "plat": 31.9293,
-   "plon": 34.7987
+   "plon": 34.7987,
+   "url": "https://www.vidacpharma.com",
+   "linkedin": "https://www.linkedin.com/company/vidac-pharma/"
   },
   {
    "name": "Celleste-Bio",
@@ -8233,7 +8526,9 @@
    "lat": 32.8625,
    "lon": 35.247,
    "plat": 32.8625,
-   "plon": 35.247
+   "plon": 35.247,
+   "url": "https://www.celleste-bio.com",
+   "linkedin": "https://www.linkedin.com/company/celleste-bio/"
   },
   {
    "name": "Vensica Therapeutics",
@@ -8271,7 +8566,9 @@
    "lat": 32.32052,
    "lon": 34.84667,
    "plat": 32.3215,
-   "plon": 34.8532
+   "plon": 34.8532,
+   "url": "https://www.vensica.com",
+   "linkedin": "https://www.linkedin.com/company/5350087/"
   },
   {
    "name": "ViAqua Therapeutics",
@@ -8309,7 +8606,8 @@
    "lat": 32.79672,
    "lon": 34.99845,
    "plat": 32.794,
-   "plon": 34.9896
+   "plon": 34.9896,
+   "url": "https://www.viaqua-t.com"
   },
   {
    "name": "AlgaHealth",
@@ -8347,7 +8645,8 @@
    "lat": 32.4639,
    "lon": 35.0047,
    "plat": 32.4639,
-   "plon": 35.0047
+   "plon": 35.0047,
+   "url": "https://alga-health.com"
   },
   {
    "name": "Kokomodo",
@@ -8385,7 +8684,8 @@
    "lat": 31.87538,
    "lon": 34.8189,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://www.thekokomodo.com"
   },
   {
    "name": "Derma Gene",
@@ -8499,7 +8799,8 @@
    "lat": 32.18865,
    "lon": 34.87479,
    "plat": 32.1848,
-   "plon": 34.8713
+   "plon": 34.8713,
+   "url": "https://www.renovate.bio"
   },
   {
    "name": "Raptor Bio",
@@ -8537,7 +8838,9 @@
    "lat": 32.51989,
    "lon": 34.94255,
    "plat": 32.518,
-   "plon": 34.945
+   "plon": 34.945,
+   "url": "https://www.bioraptor.ai",
+   "linkedin": "https://www.linkedin.com/company/bioraptor/"
   },
   {
    "name": "Fungit Biosolutions",
@@ -8727,7 +9030,9 @@
    "lat": 31.93631,
    "lon": 34.81443,
    "plat": 31.9293,
-   "plon": 34.7987
+   "plon": 34.7987,
+   "url": "https://www.ibi-ag.com",
+   "linkedin": "https://www.linkedin.com/company/ibi-ag/"
   },
   {
    "name": "AquaGene Tech",
@@ -8955,7 +9260,8 @@
    "lat": 32.10204,
    "lon": 34.77022,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://www.elapharma.com"
   },
   {
    "name": "Exocure Therapeutics",
@@ -8993,7 +9299,8 @@
    "lat": 32.865,
    "lon": 35.295,
    "plat": 32.865,
-   "plon": 35.295
+   "plon": 35.295,
+   "url": "https://exocure-therapeutics.com"
   },
   {
    "name": "BDUK Therapeutics",
@@ -9259,7 +9566,8 @@
    "lat": 31.7758,
    "lon": 35.20102,
    "plat": 31.7683,
-   "plon": 35.2137
+   "plon": 35.2137,
+   "url": "https://neurogenesis-cell.com"
   },
   {
    "name": "Briya Labs",
@@ -9373,7 +9681,9 @@
    "lat": 32.79721,
    "lon": 34.98036,
    "plat": 32.794,
-   "plon": 34.9896
+   "plon": 34.9896,
+   "url": "https://www.remedycell.com",
+   "linkedin": "https://www.linkedin.com/company/remedy-cell-ltd/"
   },
   {
    "name": "Kickin Bio",
@@ -9525,7 +9835,8 @@
    "lat": 31.6603,
    "lon": 34.9945,
    "plat": 31.6603,
-   "plon": 34.9945
+   "plon": 34.9945,
+   "url": "https://www.avertto.com"
   },
   {
    "name": "Plas-Free",
@@ -9677,7 +9988,9 @@
    "lat": 32.08636,
    "lon": 34.80628,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://www.animabiotech.com",
+   "linkedin": "https://www.linkedin.com/company/anima-biotech/"
   },
   {
    "name": "Aummune",
@@ -9943,7 +10256,8 @@
    "lat": 32.06524,
    "lon": 34.771,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://www.medistat.co.il"
   },
   {
    "name": "Nasus Pharma",
@@ -9981,7 +10295,8 @@
    "lat": 32.09398,
    "lon": 34.80595,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://www.nasuspharma.com"
   },
   {
    "name": "Neurim Pharmaceuticals",
@@ -10019,7 +10334,9 @@
    "lat": 32.09278,
    "lon": 34.75688,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://www.neurim.com",
+   "linkedin": "https://www.linkedin.com/company/neurim-pharmaceuticals-ltd/"
   },
   {
    "name": "NeuroKaire",
@@ -10057,7 +10374,9 @@
    "lat": 32.06537,
    "lon": 34.7943,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://www.neurokaire.com",
+   "linkedin": "https://www.linkedin.com/company/neurokaire/"
   },
   {
    "name": "ScionxBio",
@@ -10133,7 +10452,9 @@
    "lat": 32.07281,
    "lon": 34.75912,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://www.twistbioscience.com",
+   "linkedin": "https://www.linkedin.com/company/twist-bioscience/"
   },
   {
    "name": "Unipharm",
@@ -10171,7 +10492,8 @@
    "lat": 32.0815,
    "lon": 34.80868,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://www.unipharm.co.il"
   },
   {
    "name": "Zentara",
@@ -10247,7 +10569,8 @@
    "lat": 32.06194,
    "lon": 34.77965,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://www.allucent.com"
   },
   {
    "name": "NeuraLight",
@@ -10285,7 +10608,9 @@
    "lat": 32.1014,
    "lon": 34.80216,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://neuralight.ai",
+   "linkedin": "https://www.linkedin.com/company/neuralight/"
   },
   {
    "name": "Syqe Medical",
@@ -10323,7 +10648,8 @@
    "lat": 32.08507,
    "lon": 34.75376,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://www.syqemedical.com"
   },
   {
    "name": "AID Genomics",
@@ -10399,7 +10725,9 @@
    "lat": 31.88714,
    "lon": 34.8329,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://www.emendobio.com",
+   "linkedin": "https://www.linkedin.com/company/emendo-biotheraputics/"
   },
   {
    "name": "Fore Biotherapeutics",
@@ -10475,7 +10803,8 @@
    "lat": 31.87364,
    "lon": 34.80645,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://www.nanocarry.com"
   },
   {
    "name": "ProSpec-Tany TechnoGene",
@@ -10513,7 +10842,9 @@
    "lat": 31.90426,
    "lon": 34.83032,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://www.prospecbio.com",
+   "linkedin": "https://www.linkedin.com/company/prospec-tany-technogene-ltd/"
   },
   {
    "name": "Raziel Therapeutics",
@@ -10551,7 +10882,8 @@
    "lat": 31.89528,
    "lon": 34.78793,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://www.raziel-therapy.com"
   },
   {
    "name": "Agrematch",
@@ -10589,7 +10921,9 @@
    "lat": 31.87742,
    "lon": 34.82671,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://www.agrematch.com",
+   "linkedin": "https://www.linkedin.com/company/agrematch/"
   },
   {
    "name": "Amai Proteins",
@@ -10627,7 +10961,9 @@
    "lat": 31.91317,
    "lon": 34.81218,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://amaiproteins.com",
+   "linkedin": "https://www.linkedin.com/company/amai-proteins/"
   },
   {
    "name": "Beyond Air Israel",
@@ -10665,7 +11001,9 @@
    "lat": 31.87815,
    "lon": 34.79429,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://www.beyondair.net",
+   "linkedin": "https://www.linkedin.com/company/beyondair/"
   },
   {
    "name": "BioHarvest Sciences",
@@ -10703,7 +11041,9 @@
    "lat": 31.89386,
    "lon": 34.83573,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://www.bioharvest.com",
+   "linkedin": "https://www.linkedin.com/company/bioharvestsciences/"
   },
   {
    "name": "Accellix",
@@ -10741,7 +11081,9 @@
    "lat": 31.7552,
    "lon": 35.21716,
    "plat": 31.7683,
-   "plon": 35.2137
+   "plon": 35.2137,
+   "url": "https://www.accellix.com",
+   "linkedin": "https://www.linkedin.com/company/accellix/"
   },
   {
    "name": "Adenocyte",
@@ -10779,7 +11121,8 @@
    "lat": 31.7802,
    "lon": 35.22172,
    "plat": 31.7683,
-   "plon": 35.2137
+   "plon": 35.2137,
+   "url": "https://www.adenocyte.com"
   },
   {
    "name": "Alomone Labs",
@@ -10817,7 +11160,9 @@
    "lat": 31.76405,
    "lon": 35.19801,
    "plat": 31.7683,
-   "plon": 35.2137
+   "plon": 35.2137,
+   "url": "https://www.alomone.com",
+   "linkedin": "https://www.linkedin.com/company/alomone-labs/"
   },
   {
    "name": "Concenter BioPharma",
@@ -10893,7 +11238,8 @@
    "lat": 31.78172,
    "lon": 35.20709,
    "plat": 31.7683,
-   "plon": 35.2137
+   "plon": 35.2137,
+   "url": "https://www.izunpharma.com"
   },
   {
    "name": "LipoCure",
@@ -10931,7 +11277,8 @@
    "lat": 31.75436,
    "lon": 35.2078,
    "plat": 31.7683,
-   "plon": 35.2137
+   "plon": 35.2137,
+   "url": "http://lipocurerx.com"
   },
   {
    "name": "Omnix Medical",
@@ -10969,7 +11316,8 @@
    "lat": 31.77531,
    "lon": 35.2294,
    "plat": 31.7683,
-   "plon": 35.2137
+   "plon": 35.2137,
+   "url": "https://omnixmedical.com"
   },
   {
    "name": "Salignostics",
@@ -11007,7 +11355,9 @@
    "lat": 31.77221,
    "lon": 35.19626,
    "plat": 31.7683,
-   "plon": 35.2137
+   "plon": 35.2137,
+   "url": "https://www.salignostics.com",
+   "linkedin": "https://www.linkedin.com/company/salignostics/"
   },
   {
    "name": "Terrapeutics Pharma",
@@ -11083,7 +11433,8 @@
    "lat": 31.78391,
    "lon": 35.21686,
    "plat": 31.7683,
-   "plon": 35.2137
+   "plon": 35.2137,
+   "url": "https://www.ambrosia.bio"
   },
   {
    "name": "Cell Cure Neurosciences",
@@ -11159,7 +11510,9 @@
    "lat": 31.93321,
    "lon": 34.78123,
    "plat": 31.9293,
-   "plon": 34.7987
+   "plon": 34.7987,
+   "url": "https://www.avernatx.com",
+   "linkedin": "https://www.linkedin.com/company/avernatx/"
   },
   {
    "name": "Bioforum",
@@ -11197,7 +11550,9 @@
    "lat": 31.91619,
    "lon": 34.80863,
    "plat": 31.9293,
-   "plon": 34.7987
+   "plon": 34.7987,
+   "url": "https://www.bioforumgroup.com",
+   "linkedin": "https://www.linkedin.com/company/bioforum-ltd/"
   },
   {
    "name": "NanoSynex",
@@ -11235,7 +11590,8 @@
    "lat": 31.94491,
    "lon": 34.80186,
    "plat": 31.9293,
-   "plon": 34.7987
+   "plon": 34.7987,
+   "url": "https://nanosynex.com"
   },
   {
    "name": "Pharma Clinical",
@@ -11425,7 +11781,9 @@
    "lat": 32.15904,
    "lon": 34.85094,
    "plat": 32.1624,
-   "plon": 34.8447
+   "plon": 34.8447,
+   "url": "https://geneyx.com",
+   "linkedin": "https://www.linkedin.com/company/geneyxgenomex/"
   },
   {
    "name": "Prilenia Therapeutics",
@@ -11463,7 +11821,9 @@
    "lat": 32.16902,
    "lon": 34.8426,
    "plat": 32.1624,
-   "plon": 34.8447
+   "plon": 34.8447,
+   "url": "https://prilenia.com",
+   "linkedin": "https://www.linkedin.com/company/prilenia/"
   },
   {
    "name": "Revium Rx",
@@ -11539,7 +11899,8 @@
    "lat": 32.165,
    "lon": 34.805,
    "plat": 32.165,
-   "plon": 34.805
+   "plon": 34.805,
+   "url": "https://www.regentis.co.il"
   },
   {
    "name": "BioGenCell",
@@ -11691,7 +12052,9 @@
    "lat": 32.08064,
    "lon": 34.89403,
    "plat": 32.084,
-   "plon": 34.8878
+   "plon": 34.8878,
+   "url": "https://www.isotopia-global.com",
+   "linkedin": "https://www.linkedin.com/company/isotopia-molecular-imaging-ltd/"
   },
   {
    "name": "ImmuneWalk Therapeutics",
@@ -11805,7 +12168,8 @@
    "lat": 32.07676,
    "lon": 34.83421,
    "plat": 32.0807,
-   "plon": 34.8338
+   "plon": 34.8338,
+   "url": "https://www.sterobiotechs.com"
   },
   {
    "name": "Modulight Bio",
@@ -11919,7 +12283,9 @@
    "lat": 31.95289,
    "lon": 34.89257,
    "plat": 31.951,
-   "plon": 34.895
+   "plon": 34.895,
+   "url": "https://www.panaxia.co.il",
+   "linkedin": "https://www.linkedin.com/company/panaxia-pharmaceutical-industries-ltd./"
   },
   {
    "name": "Proteimax Biotechnology Israel",
@@ -12147,7 +12513,8 @@
    "lat": 31.61,
    "lon": 34.7642,
    "plat": 31.61,
-   "plon": 34.7642
+   "plon": 34.7642,
+   "url": "https://www.opko.com"
   },
   {
    "name": "Gamida Cell",
@@ -12185,7 +12552,9 @@
    "lat": 31.76695,
    "lon": 35.23284,
    "plat": 31.7683,
-   "plon": 35.2137
+   "plon": 35.2137,
+   "url": "https://www.gamida-cell.com",
+   "linkedin": "https://www.linkedin.com/company/8310772/"
   },
   {
    "name": "Brevel",
@@ -12223,7 +12592,9 @@
    "lat": 31.61189,
    "lon": 34.76178,
    "plat": 31.61,
-   "plon": 34.7642
+   "plon": 34.7642,
+   "url": "https://brevel.co.il",
+   "linkedin": "https://www.linkedin.com/company/brevel/"
   },
   {
    "name": "Barcode Nanotech",
@@ -12337,7 +12708,8 @@
    "lat": 32.69158,
    "lon": 35.30796,
    "plat": 32.6996,
-   "plon": 35.3035
+   "plon": 35.3035,
+   "url": "https://elganpharma.com"
   },
   {
    "name": "Biond Biologics",
@@ -12375,7 +12747,8 @@
    "lat": 33.00689,
    "lon": 35.09554,
    "plat": 33.005,
-   "plon": 35.098
+   "plon": 35.098,
+   "url": "https://www.biondbio.com"
   },
   {
    "name": "AnserBio",
@@ -12451,7 +12824,9 @@
    "lat": 32.572,
    "lon": 34.952,
    "plat": 32.572,
-   "plon": 34.952
+   "plon": 34.952,
+   "url": "https://www.tarsierpharma.com",
+   "linkedin": "https://www.linkedin.com/company/tarsius-pharma/"
   },
   {
    "name": "Adva Biotechnology",
@@ -12489,7 +12864,8 @@
    "lat": 32.905,
    "lon": 35.175,
    "plat": 32.905,
-   "plon": 35.175
+   "plon": 35.175,
+   "url": "https://www.advabio.com"
   },
   {
    "name": "Neuromagen Pharma",
@@ -12565,7 +12941,9 @@
    "lat": 32.0956,
    "lon": 34.9566,
    "plat": 32.0956,
-   "plon": 34.9566
+   "plon": 34.9566,
+   "url": "https://sealantium-med.com",
+   "linkedin": "https://www.linkedin.com/company/sealantium-medical/"
   },
   {
    "name": "CTNT",
@@ -12641,7 +13019,8 @@
    "lat": 31.78046,
    "lon": 35.20047,
    "plat": 31.7683,
-   "plon": 35.2137
+   "plon": 35.2137,
+   "url": "https://www.lipomedix.com"
   },
   {
    "name": "Better Juice",
@@ -12679,7 +13058,9 @@
    "lat": 31.94191,
    "lon": 34.81219,
    "plat": 31.9293,
-   "plon": 34.7987
+   "plon": 34.7987,
+   "url": "https://www.better-juice.com",
+   "linkedin": "https://www.linkedin.com/company/better-juice/"
   },
   {
    "name": "Blue Tree",
@@ -12717,7 +13098,8 @@
    "lat": 32.06931,
    "lon": 34.8028,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://bluetree-tech.com"
   },
   {
    "name": "Kinoko Tech",
@@ -12793,7 +13175,9 @@
    "lat": 32.76385,
    "lon": 34.97521,
    "plat": 32.76,
-   "plon": 34.9717
+   "plon": 34.9717,
+   "url": "https://www.maolac.com",
+   "linkedin": "https://www.linkedin.com/company/maolac/"
   },
   {
    "name": "Exosomm",
@@ -12831,7 +13215,8 @@
    "lat": 32.9894,
    "lon": 35.6914,
    "plat": 32.9894,
-   "plon": 35.6914
+   "plon": 35.6914,
+   "url": "https://www.exosomm.com"
   },
   {
    "name": "ProLeafEra",
@@ -12869,7 +13254,9 @@
    "lat": 32.6286,
    "lon": 35.3044,
    "plat": 32.6286,
-   "plon": 35.3044
+   "plon": 35.3044,
+   "url": "https://www.proleafera.com",
+   "linkedin": "https://www.linkedin.com/company/proleafera/"
   },
   {
    "name": "Aidoc",
@@ -12907,7 +13294,9 @@
    "lat": 32.10927,
    "lon": 34.77904,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://www.aidoc.com",
+   "linkedin": "https://www.linkedin.com/company/aidoc/"
   },
   {
    "name": "Better Pulse",
@@ -12945,7 +13334,8 @@
    "lat": 32.1667,
    "lon": 34.8667,
    "plat": 32.1667,
-   "plon": 34.8667
+   "plon": 34.8667,
+   "url": "https://better-pulse.com"
   },
   {
    "name": "Biokine Therapeutics",
@@ -12983,7 +13373,8 @@
    "lat": 31.92771,
    "lon": 34.77845,
    "plat": 31.9293,
-   "plon": 34.7987
+   "plon": 34.7987,
+   "url": "https://biokine.com"
   },
   {
    "name": "BiomX",
@@ -13059,7 +13450,9 @@
    "lat": 32.16512,
    "lon": 34.85349,
    "plat": 32.1624,
-   "plon": 34.8447
+   "plon": 34.8447,
+   "url": "https://bluewindmedical.com",
+   "linkedin": "https://www.linkedin.com/company/bluewind-medical/"
   },
   {
    "name": "Boston Oncology",
@@ -13089,7 +13482,9 @@
     "region": "Unknown",
     "stage": "Commercial",
     "note": "HQ in Boston, plants in Saudi Arabia; No Israeli activity found – probably listed by mistake; Per biotech-careers.org (employer map, Israel)"
-   }
+   },
+   "url": "https://www.bostononcology.com",
+   "linkedin": "https://www.linkedin.com/company/boston-oncology-llc/"
   },
   {
    "name": "Brainsgate",
@@ -13127,7 +13522,8 @@
    "lat": 32.49606,
    "lon": 34.90041,
    "plat": 32.5,
-   "plon": 34.9
+   "plon": 34.9,
+   "url": "https://www.brainsgate.com"
   },
   {
    "name": "BrainsWay",
@@ -13165,7 +13561,9 @@
    "lat": 31.7515,
    "lon": 35.21379,
    "plat": 31.7683,
-   "plon": 35.2137
+   "plon": 35.2137,
+   "url": "https://www.brainsway.com",
+   "linkedin": "https://www.linkedin.com/company/brainsway/"
   },
   {
    "name": "C2i Genomics",
@@ -13203,7 +13601,8 @@
    "lat": 32.75902,
    "lon": 34.96514,
    "plat": 32.76,
-   "plon": 34.9717
+   "plon": 34.9717,
+   "url": "https://www.veracyte.com"
   },
   {
    "name": "CartiHeal",
@@ -13241,7 +13640,8 @@
    "lat": 32.18009,
    "lon": 34.90516,
    "plat": 32.1782,
-   "plon": 34.9076
+   "plon": 34.9076,
+   "url": "https://www.smith-nephew.com"
   },
   {
    "name": "cCAM Biotherapeutics",
@@ -13317,7 +13717,9 @@
    "lat": 31.78091,
    "lon": 35.22716,
    "plat": 31.7683,
-   "plon": 35.2137
+   "plon": 35.2137,
+   "url": "https://www.centarix.com",
+   "linkedin": "https://www.linkedin.com/company/centarix/"
   },
   {
    "name": "Chiasma",
@@ -13355,7 +13757,8 @@
    "lat": 31.94672,
    "lon": 34.79497,
    "plat": 31.9293,
-   "plon": 34.7987
+   "plon": 34.7987,
+   "url": "https://www.chiesi.com"
   },
   {
    "name": "Convergent Beam Technology",
@@ -13393,7 +13796,8 @@
    "lat": 32.78598,
    "lon": 34.99406,
    "plat": 32.794,
-   "plon": 34.9896
+   "plon": 34.9896,
+   "url": "https://convergent-rnr.com"
   },
   {
    "name": "Donisi Health",
@@ -13469,7 +13873,9 @@
    "lat": 31.87186,
    "lon": 34.81474,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://www.eloxxpharma.com",
+   "linkedin": "https://www.linkedin.com/company/eloxx-pharmaceuticals/"
   },
   {
    "name": "Endpoint Clinical",
@@ -13499,7 +13905,9 @@
     "region": "Unknown",
     "stage": "Commercial",
     "note": "HQ in Raleigh, US; No Israeli office found; Per biotech-careers.org (employer map, Israel)"
-   }
+   },
+   "url": "https://www.endpointclinical.com",
+   "linkedin": "https://www.linkedin.com/company/endpoint_464541/"
   },
   {
    "name": "Eybna",
@@ -13537,7 +13945,9 @@
    "lat": 32.17426,
    "lon": 34.90801,
    "plat": 32.1782,
-   "plon": 34.9076
+   "plon": 34.9076,
+   "url": "https://eybna.com",
+   "linkedin": "https://www.linkedin.com/company/eybna/"
   },
   {
    "name": "FDNA",
@@ -13575,7 +13985,9 @@
    "lat": 32.16561,
    "lon": 34.83553,
    "plat": 32.1624,
-   "plon": 34.8447
+   "plon": 34.8447,
+   "url": "https://www.fdna.com",
+   "linkedin": "https://www.linkedin.com/company/1728530/"
   },
   {
    "name": "ForSight Robotics",
@@ -13613,7 +14025,9 @@
    "lat": 32.50385,
    "lon": 34.9035,
    "plat": 32.5,
-   "plon": 34.9
+   "plon": 34.9,
+   "url": "https://www.forsightrobotics.com",
+   "linkedin": "https://www.linkedin.com/company/forsightrobotics/"
   },
   {
    "name": "Future Meat Technologies",
@@ -13651,7 +14065,9 @@
    "lat": 31.91036,
    "lon": 34.82555,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://www.believermeats.com",
+   "linkedin": "https://www.linkedin.com/company/believer-meats/"
   },
   {
    "name": "ImmunArray",
@@ -13689,7 +14105,8 @@
    "lat": 31.88798,
    "lon": 34.78661,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://www.immunarray.com"
   },
   {
    "name": "InspireMD",
@@ -13727,7 +14144,8 @@
    "lat": 32.08978,
    "lon": 34.81012,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://www.inspiremd.com"
   },
   {
    "name": "Intec Pharma",
@@ -13803,7 +14221,8 @@
    "lat": 31.88211,
    "lon": 34.83352,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://www.lavie-bio.com"
   },
   {
    "name": "Lifeward (ReWalk)",
@@ -13841,7 +14260,9 @@
    "lat": 32.65802,
    "lon": 35.09845,
    "plat": 32.659,
-   "plon": 35.105
+   "plon": 35.105,
+   "url": "https://golifeward.com",
+   "linkedin": "https://www.linkedin.com/company/golifeward/"
   },
   {
    "name": "LTS Lohmann (Israel)",
@@ -13879,7 +14300,8 @@
    "lat": 32.31493,
    "lon": 34.84916,
    "plat": 32.3215,
-   "plon": 34.8532
+   "plon": 34.8532,
+   "url": "https://www.ltslohmann.com"
   },
   {
    "name": "Lumenis",
@@ -13917,7 +14339,9 @@
    "lat": 32.65564,
    "lon": 35.11127,
    "plat": 32.659,
-   "plon": 35.105
+   "plon": 35.105,
+   "url": "https://www.lumenis.com",
+   "linkedin": "https://www.linkedin.com/company/lumenis/"
   },
   {
    "name": "Macrocure",
@@ -13993,7 +14417,9 @@
    "lat": 33.20306,
    "lon": 35.57041,
    "plat": 33.207,
-   "plon": 35.57
+   "plon": 35.57,
+   "url": "https://www.migal.org.il",
+   "linkedin": "https://www.linkedin.com/company/migal-galilee-research-institute/"
   },
   {
    "name": "MyHeritage",
@@ -14031,7 +14457,8 @@
    "lat": 32.0303,
    "lon": 34.8556,
    "plat": 32.0303,
-   "plon": 34.8556
+   "plon": 34.8556,
+   "url": "https://www.myheritage.com"
   },
   {
    "name": "NanoPass Technologies",
@@ -14069,7 +14496,9 @@
    "lat": 31.91413,
    "lon": 34.78745,
    "plat": 31.9293,
-   "plon": 34.7987
+   "plon": 34.7987,
+   "url": "https://www.nanopass.com",
+   "linkedin": "https://www.linkedin.com/company/3525547/"
   },
   {
    "name": "Nanox",
@@ -14107,7 +14536,9 @@
    "lat": 31.8086,
    "lon": 35.0806,
    "plat": 31.8086,
-   "plon": 35.0806
+   "plon": 35.0806,
+   "url": "https://www.nanox.vision",
+   "linkedin": "https://www.linkedin.com/company/nanox-imaging/"
   },
   {
    "name": "OrbiMed Israel",
@@ -14145,7 +14576,8 @@
    "lat": 32.15438,
    "lon": 34.84913,
    "plat": 32.1624,
-   "plon": 34.8447
+   "plon": 34.8447,
+   "url": "https://www.orbimed.com"
   },
   {
    "name": "Oxitone Medical",
@@ -14183,7 +14615,9 @@
    "lat": 32.18205,
    "lon": 34.91109,
    "plat": 32.1782,
-   "plon": 34.9076
+   "plon": 34.9076,
+   "url": "https://www.oxitone.com",
+   "linkedin": "https://www.linkedin.com/company/oxitone-medical/"
   },
   {
    "name": "PainReform",
@@ -14221,7 +14655,8 @@
    "lat": 32.09829,
    "lon": 34.75718,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://prf-tech.com"
   },
   {
    "name": "PixCell Medical",
@@ -14259,7 +14694,9 @@
    "lat": 32.66562,
    "lon": 35.10289,
    "plat": 32.659,
-   "plon": 35.105
+   "plon": 35.105,
+   "url": "https://www.pixcell-medical.com",
+   "linkedin": "https://www.linkedin.com/company/pixcell-medical-technologies/"
   },
   {
    "name": "Prodalim",
@@ -14297,7 +14734,9 @@
    "lat": 32.06148,
    "lon": 34.78964,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://www.prodalim.com",
+   "linkedin": "https://www.linkedin.com/company/prodalim/"
   },
   {
    "name": "Pronto Diagnostics",
@@ -14335,7 +14774,8 @@
    "lat": 32.10749,
    "lon": 34.79509,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://www.prontodiagnostics.com"
   },
   {
    "name": "RCK",
@@ -14411,7 +14851,9 @@
    "lat": 31.9136,
    "lon": 34.80335,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://www.savoreat.com",
+   "linkedin": "https://www.linkedin.com/company/54099853/"
   },
   {
    "name": "Theranica",
@@ -14449,7 +14891,9 @@
    "lat": 32.32422,
    "lon": 34.862,
    "plat": 32.3215,
-   "plon": 34.8532
+   "plon": 34.8532,
+   "url": "https://theranica.com",
+   "linkedin": "https://www.linkedin.com/company/theranica-bio-electronics/"
   },
   {
    "name": "Tiltan Pharma",
@@ -14563,7 +15007,8 @@
    "lat": 32.49902,
    "lon": 34.89346,
    "plat": 32.5,
-   "plon": 34.9
+   "plon": 34.9,
+   "url": "https://www.vwavemedical.com"
   },
   {
    "name": "Vaxil Bio",
@@ -14783,7 +15228,9 @@
    "lat": 32.0722,
    "lon": 34.8125,
    "plat": 32.0722,
-   "plon": 34.8125
+   "plon": 34.8125,
+   "url": "https://www.biotax.co",
+   "linkedin": "https://www.linkedin.com/company/65441497/"
   },
   {
    "name": "BioGiv",
@@ -15049,7 +15496,8 @@
    "lat": 32.03219,
    "lon": 34.85316,
    "plat": 32.0303,
-   "plon": 34.8556
+   "plon": 34.8556,
+   "url": "https://www.kansodx.com"
   },
   {
    "name": "BetterSeeds",
@@ -15087,7 +15535,8 @@
    "lat": 32.16859,
    "lon": 34.86426,
    "plat": 32.1667,
-   "plon": 34.8667
+   "plon": 34.8667,
+   "url": "https://www.betterseeds.com"
   },
   {
    "name": "Daika Wood",
@@ -15125,7 +15574,8 @@
    "lat": 32.09749,
    "lon": 34.95416,
    "plat": 32.0956,
-   "plon": 34.9566
+   "plon": 34.9566,
+   "url": "https://www.daikawood.com"
   },
   {
    "name": "RedC Biotech",
@@ -15201,7 +15651,9 @@
    "lat": 32.02636,
    "lon": 34.85601,
    "plat": 32.0303,
-   "plon": 34.8556
+   "plon": 34.8556,
+   "url": "https://www.outsense.ai",
+   "linkedin": "https://www.linkedin.com/company/outsenseai/"
   },
   {
    "name": "Oshi",
@@ -15239,7 +15691,8 @@
    "lat": 31.90028,
    "lon": 34.78643,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://oshi.com"
   },
   {
    "name": "Day 8",
@@ -15277,7 +15730,9 @@
    "lat": 31.87287,
    "lon": 34.82378,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://www.day8food.com",
+   "linkedin": "https://www.linkedin.com/company/day-8-food/"
   },
   {
    "name": "Ojo Therapeutics",
@@ -15383,7 +15838,8 @@
    "lat": 32.425,
    "lon": 35.0,
    "plat": 32.425,
-   "plon": 35.0
+   "plon": 35.0,
+   "url": "https://www.ennocure.com"
   },
   {
    "name": "MaxOvary",
@@ -15459,7 +15915,9 @@
    "lat": 31.75313,
    "lon": 35.20247,
    "plat": 31.7683,
-   "plon": 35.2137
+   "plon": 35.2137,
+   "url": "https://www.itayandbeyond.com",
+   "linkedin": "https://www.linkedin.com/company/itayandbiond/"
   },
   {
    "name": "JVP",
@@ -15497,7 +15955,9 @@
    "lat": 31.77309,
    "lon": 35.23429,
    "plat": 31.7683,
-   "plon": 35.2137
+   "plon": 35.2137,
+   "url": "https://www.jvpvc.com",
+   "linkedin": "https://www.linkedin.com/company/jvp/"
   },
   {
    "name": "Camelot Biocapital",
@@ -15565,7 +16025,8 @@
    "lat": 31.91482,
    "lon": 34.81801,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://www.thekitchenhub.com"
   },
   {
    "name": "InNegev",
@@ -15679,7 +16140,9 @@
    "lat": 31.88031,
    "lon": 34.78867,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://www.hylabs.co.il",
+   "linkedin": "https://www.linkedin.com/company/hylabs-hy-laboratories-ltd/"
   },
   {
    "name": "Rhenium",
@@ -15717,7 +16180,9 @@
    "lat": 31.89464,
    "lon": 35.01662,
    "plat": 31.898,
-   "plon": 35.0104
+   "plon": 35.0104,
+   "url": "https://rheniumbio.co.il",
+   "linkedin": "https://www.linkedin.com/company/rhenium/"
   },
   {
    "name": "אלי״ן – בית חולים שיקומי",
@@ -15755,7 +16220,9 @@
    "lat": 31.77669,
    "lon": 35.19449,
    "plat": 31.7683,
-   "plon": 35.2137
+   "plon": 35.2137,
+   "url": "https://www.alyn.org",
+   "linkedin": "https://www.linkedin.com/company/alyn-hospital/"
   },
   {
    "name": "GFI Israel",
@@ -15793,7 +16260,9 @@
    "lat": 32.18382,
    "lon": 34.86478,
    "plat": 32.1848,
-   "plon": 34.8713
+   "plon": 34.8713,
+   "url": "https://gfi.org.il",
+   "linkedin": "https://www.linkedin.com/company/gfiisrael/"
   },
   {
    "name": "SeeTree",
@@ -15831,7 +16300,9 @@
    "lat": 32.07591,
    "lon": 34.8094,
    "plat": 32.0853,
-   "plon": 34.7818
+   "plon": 34.7818,
+   "url": "https://www.seetree.ai",
+   "linkedin": "https://www.linkedin.com/company/seetree/"
   },
   {
    "name": "Plantopia",
@@ -15869,7 +16340,9 @@
    "lat": 32.49664,
    "lon": 34.90626,
    "plat": 32.5,
-   "plon": 34.9
+   "plon": 34.9,
+   "url": "https://plantopia.bio",
+   "linkedin": "https://www.linkedin.com/company/plantopia-ltd/"
   },
   {
    "name": "ReSynapse Therapeutics",
@@ -15907,7 +16380,8 @@
    "lat": 31.93769,
    "lon": 34.77945,
    "plat": 31.9293,
-   "plon": 34.7987
+   "plon": 34.7987,
+   "url": "https://resynapse.carrd.co"
   },
   {
    "name": "ViVac Pharma",
@@ -16051,7 +16525,9 @@
    "lat": 32.80286,
    "lon": 34.99291,
    "plat": 32.794,
-   "plon": 34.9896
+   "plon": 34.9896,
+   "url": "https://www.mealafood.com",
+   "linkedin": "https://www.linkedin.com/company/meala-foodtech/"
   },
   {
    "name": "Sea2Cell",
@@ -16089,7 +16565,8 @@
    "lat": 33.20602,
    "lon": 35.56341,
    "plat": 33.207,
-   "plon": 35.57
+   "plon": 35.57,
+   "url": "https://sea2cell.com"
   },
   {
    "name": "Sweet Balance",
@@ -16355,7 +16832,8 @@
    "lat": 31.91188,
    "lon": 34.8063,
    "plat": 31.9293,
-   "plon": 34.7987
+   "plon": 34.7987,
+   "url": "https://www.weedout-ibs.com"
   },
   {
    "name": "iwi Life",
@@ -16431,7 +16909,8 @@
    "lat": 31.7857,
    "lon": 35.22203,
    "plat": 31.7683,
-   "plon": 35.2137
+   "plon": 35.2137,
+   "url": "https://www.diptera.ai"
   },
   {
    "name": "Accelix",
@@ -16469,7 +16948,9 @@
    "lat": 31.76017,
    "lon": 35.19352,
    "plat": 31.7683,
-   "plon": 35.2137
+   "plon": 35.2137,
+   "url": "https://www.accellix.com",
+   "linkedin": "https://www.linkedin.com/company/accellix/"
   },
   {
    "name": "CannaSoul Analytics",
@@ -16583,7 +17064,8 @@
    "lat": 31.91112,
    "lon": 34.79442,
    "plat": 31.8928,
-   "plon": 34.8113
+   "plon": 34.8113,
+   "url": "https://www.pocared.com"
   }
  ]
 }
