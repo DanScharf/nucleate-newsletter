@@ -502,6 +502,11 @@ function start() {
       _search: norm([d.name, d.he.field, d.en.field, d.he.city, d.en.city, d.he.desc, d.en.desc, d.he.region, d.en.region, d.he.note, d.en.note].join(" | "))
     }));
     st.on = new Set(CATS.map(c => c.id));
+    // deep link from other pages: map.html?cat=food,ai shows only those categories
+    try {
+      const want = (new URLSearchParams(location.search).get("cat") || "").split(",").filter(id => CAT[id]);
+      if (want.length) st.on = new Set(want);
+    } catch (e) {}
     compute(); applyLang();
     return topo.then(build).catch(err => {
       console.warn("[ecosystem map]", err);

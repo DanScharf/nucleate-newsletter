@@ -1,0 +1,75 @@
+/* Shared by public.html, map.html and sun.html.
+   Loaded AFTER each page's own <style>, so it wins: one header, one nav, calmer and more readable type. */
+
+/* ---------- readability ---------- */
+:root{--muted:#4B5C6F;--line:#D3DCE5}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--muted:#A3B4C6;--line:#263649}}
+:root[data-theme="dark"]{--muted:#A3B4C6;--line:#263649}
+body{font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+html{scroll-padding-top:84px}
+.sub{font-size:16.5px;line-height:1.6}
+h2{line-height:1.15;text-wrap:balance}
+main{padding-bottom:56px}
+
+/* ---------- header + main nav ---------- */
+.top .wrap{height:64px;gap:18px}
+.brand{flex:none}
+.mainnav{display:flex;gap:4px;margin-inline:auto;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:4px}
+.mainnav a{display:flex;align-items:center;gap:8px;color:var(--band-muted);text-decoration:none;padding:8px 14px;border-radius:9px;font-weight:600;font-size:14.5px;white-space:nowrap;transition:background .15s,color .15s}
+.mainnav a svg{flex:none;opacity:.85}
+.mainnav a:hover{color:var(--band-ink);background:rgba(255,255,255,.07)}
+.mainnav a[aria-current="page"]{background:var(--band-ink);color:var(--band)}
+.mainnav a[aria-current="page"] svg{opacity:1}
+.mainnav .s{display:none}
+.top .btn.wa{flex:none;margin-left:0}
+.top .btn.wa .s{display:none}
+/* phones + small tablets: nav becomes a full-width tab row under the brand */
+@media (max-width:860px){
+  html{scroll-padding-top:124px}
+  .top .wrap{height:auto;flex-wrap:wrap;row-gap:0;padding-top:8px;padding-bottom:8px}
+  .brand{order:1;height:44px}
+  .top .btn.wa{order:2;margin-left:auto;padding:8px 12px;font-size:13.5px}
+  .mainnav{order:3;flex-basis:100%;margin:8px 0 0;display:grid;grid-template-columns:repeat(3,1fr)}
+  .mainnav a{justify-content:center;flex-direction:column;gap:2px;padding:7px 4px;font-size:13px;line-height:1.2}
+}
+@media (max-width:420px){
+  .mainnav .l{display:none} .mainnav .s{display:inline}
+  .top .btn.wa .l{display:none} .top .btn.wa .s{display:inline}
+  .brand small{display:none}
+}
+
+/* ---------- cards & panels: a little more air ---------- */
+.card{padding:18px 18px 14px;gap:10px;border-radius:16px}
+.card .t{font-size:17px}
+.card .s{font-size:15px;line-height:1.6;color:color-mix(in srgb,var(--ink) 78%,var(--bg))}
+.card .m{font-size:13.5px;color:var(--muted)}
+.cards{gap:16px}
+.isec{margin-bottom:30px} .isec h4{font-size:21px}
+.ev{padding:16px}
+footer{border-top:1px solid var(--line);margin-top:8px}
+footer a{color:var(--muted)} footer a:hover{color:var(--accent)}
+
+/* ---------- newsletter hero: shorter and calmer on phones ---------- */
+@media (max-width:640px){
+  .hero .in{padding-top:178px!important;padding-bottom:36px!important}
+  .hero h1{font-size:40px}
+  .hero .lead{font-size:16.5px}
+  .hero .acts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .hero .acts .btn{white-space:normal;text-align:center;padding:11px 10px}
+  .stats{gap:22px;margin-top:26px}
+  .cards{grid-template-columns:1fr}
+  section.blk{padding-top:40px}
+  .ihead{padding:18px}
+}
+
+/* ---------- "explore" promo pair (newsletter page) ---------- */
+.explore{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:56px}
+@media (max-width:760px){.explore{grid-template-columns:1fr}}
+.xcard{position:relative;display:flex;gap:16px;align-items:center;padding:20px;border-radius:18px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);color:var(--ink);text-decoration:none;overflow:hidden;transition:border-color .15s,transform .15s}
+.xcard:hover{border-color:var(--accent);transform:translateY(-1px)}
+.xcard .ic{flex:none;width:56px;height:56px;border-radius:14px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent)}
+.xcard b{display:block;font-family:var(--display);font-size:19px;line-height:1.2;margin-bottom:3px}
+.xcard span{color:var(--muted);font-size:14.5px;line-height:1.45;display:block}
+.xcard .go{margin-inline-start:auto;flex:none;color:var(--accent);font-size:20px}
+
+@media (prefers-reduced-motion:reduce){.xcard,.mainnav a{transition:none}}

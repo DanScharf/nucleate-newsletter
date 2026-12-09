@@ -1,0 +1,1204 @@
+{
+ "fields": [
+  {
+   "id": "bioinfo",
+   "color": "#2F6FDB",
+   "map": [
+    "ai"
+   ],
+   "en": {
+    "name": "Bioinformatics & Computational Biology",
+    "short": "Bioinformatics",
+    "intro": "Modern biology produces more data than anyone can read: billions of DNA letters per genome, microscope images, clinical records. Computational biologists write the algorithms that turn that data into answers, such as finding the mutation that drives a tumour, predicting a protein's 3D shape, or using AI to pick the drug candidate most likely to work. You can come into it from biology or from computer science. The field needs both.",
+    "fit": "you like code, statistics and finding patterns in big data, and want to touch many areas of biology from one desk."
+   },
+   "he": {
+    "name": "ביואינפורמטיקה וביולוגיה חישובית",
+    "short": "ביואינפורמטיקה",
+    "intro": "הביולוגיה של היום מייצרת יותר מידע ממה שאדם יכול לקרוא: מיליארדי אותיות DNA בכל גנום, תמונות מיקרוסקופ ורשומות רפואיות. ביולוגים חישוביים כותבים את האלגוריתמים שהופכים את המידע הזה לתשובות, למשל זיהוי המוטציה שמניעה גידול, חיזוי המבנה התלת-ממדי של חלבון, או שימוש ב-AI כדי לבחור את מועמד התרופה שהכי סביר שיעבוד. אפשר להגיע לתחום מביולוגיה או ממדעי המחשב, והוא צריך את שניהם.",
+    "fit": "אתם אוהבים קוד, סטטיסטיקה וחיפוש דפוסים בכמויות גדולות של מידע, ורוצים לגעת בהרבה תחומים בביולוגיה מול מסך אחד."
+   },
+   "subs": [
+    {
+     "en": {
+      "name": "Genomics & Sequencing",
+      "desc": "Reading and analysing whole genomes to understand variation and disease."
+     },
+     "he": {
+      "name": "גנומיקה וריצוף",
+      "desc": "קריאה וניתוח של גנומים שלמים כדי להבין שונות גנטית ומחלות."
+     }
+    },
+    {
+     "en": {
+      "name": "Cancer Bioinformatics",
+      "desc": "Finding the mutations and signatures that drive tumours and guide treatment."
+     },
+     "he": {
+      "name": "ביואינפורמטיקה של סרטן",
+      "desc": "זיהוי המוטציות והחתימות שמניעות גידולים ומכוונות את הטיפול."
+     }
+    },
+    {
+     "en": {
+      "name": "AI-Driven Drug Discovery",
+      "desc": "Machine learning that finds drug targets and designs or screens drug candidates.",
+      "s": "AI Drug Discovery"
+     },
+     "he": {
+      "name": "גילוי תרופות מבוסס AI",
+      "desc": "למידת מכונה שמאתרת מטרות לתרופות ומתכננת או מסננת מועמדים."
+     }
+    },
+    {
+     "en": {
+      "name": "Computational Protein Design",
+      "desc": "Designing new proteins on a computer, from enzymes to binders and vaccines.",
+      "s": "Protein Design"
+     },
+     "he": {
+      "name": "תכנון חלבונים חישובי",
+      "desc": "תכנון חלבונים חדשים במחשב, מאנזימים ועד נוגדנים וחיסונים.",
+      "s": "תכנון חלבונים"
+     }
+    },
+    {
+     "en": {
+      "name": "Precision Medicine",
+      "desc": "Matching each patient to the treatment that fits their genes and biology."
+     },
+     "he": {
+      "name": "רפואה מותאמת אישית",
+      "desc": "התאמת הטיפול לכל מטופל לפי הגנים והביולוגיה שלו."
+     }
+    }
+   ]
+  },
+  {
+   "id": "pharma",
+   "color": "#11968A",
+   "map": [
+    "pharma"
+   ],
+   "en": {
+    "name": "Pharmaceuticals & Drug Development",
+    "short": "Pharma & Drugs",
+    "intro": "Drug development is the long road from a promising molecule to a medicine in the pharmacy: discovery, lab and animal studies, three phases of clinical trials and regulatory approval. It often takes 10–15 years. The field covers classic small-molecule pills, antibodies and other biologics, vaccines, and the generics and biosimilars that make medicines affordable. Israel is home to global companies like Teva alongside hundreds of drug startups.",
+    "fit": "you want rigorous, high-impact science, enjoy chemistry or biology, and are comfortable with long timelines and regulation."
+   },
+   "he": {
+    "name": "תרופות ופיתוח תרופות",
+    "short": "תרופות",
+    "intro": "פיתוח תרופה הוא הדרך הארוכה ממולקולה מבטיחה ועד תרופה על מדף בית המרקחת: גילוי, ניסויי מעבדה ובעלי חיים, שלושה שלבים של ניסויים קליניים ואישור רגולטורי. התהליך נמשך לרוב 10–15 שנים. התחום כולל תרופות קלאסיות (מולקולות קטנות), נוגדנים ותרופות ביולוגיות אחרות, חיסונים, וגם תרופות גנריות וביו-סימילרים שמוזילים את הטיפול. בישראל פועלות חברות עולמיות כמו טבע לצד מאות סטארט-אפים לתרופות.",
+    "fit": "אתם רוצים מדע קפדני עם השפעה גדולה, אוהבים כימיה או ביולוגיה, ולא נבהלים מלוחות זמנים ארוכים ומרגולציה."
+   },
+   "subs": [
+    {
+     "en": {
+      "name": "Small Molecule Drugs",
+      "desc": "Classic, chemically made medicines, usually taken as pills."
+     },
+     "he": {
+      "name": "תרופות מולקולה קטנה",
+      "desc": "תרופות קלאסיות שמיוצרות בסינתזה כימית, לרוב כגלולות."
+     }
+    },
+    {
+     "en": {
+      "name": "Biologics & Antibodies",
+      "desc": "Large protein drugs, like monoclonal antibodies, made by living cells."
+     },
+     "he": {
+      "name": "תרופות ביולוגיות ונוגדנים",
+      "desc": "תרופות חלבוניות גדולות, כמו נוגדנים חד-שבטיים, שמיוצרות בתאים חיים."
+     }
+    },
+    {
+     "en": {
+      "name": "Generic Drugs",
+      "desc": "Approved copies of small-molecule drugs once the patent expires, at a lower price."
+     },
+     "he": {
+      "name": "תרופות גנריות",
+      "desc": "העתקים מאושרים של תרופות אחרי פקיעת הפטנט, במחיר נמוך יותר."
+     }
+    },
+    {
+     "en": {
+      "name": "Biosimilars",
+      "desc": "Highly similar versions of biologic drugs, made after their patents expire."
+     },
+     "he": {
+      "name": "ביו-סימילרים",
+      "desc": "גרסאות דומות מאוד של תרופות ביולוגיות, אחרי פקיעת הפטנט."
+     }
+    },
+    {
+     "en": {
+      "name": "Vaccines",
+      "desc": "Preparations that train the immune system to prevent infection or disease."
+     },
+     "he": {
+      "name": "חיסונים",
+      "desc": "תכשירים שמאמנים את מערכת החיסון למנוע זיהום או מחלה."
+     }
+    }
+   ]
+  },
+  {
+   "id": "disease",
+   "color": "#D2445E",
+   "map": [
+    "pharma",
+    "cgt",
+    "dx"
+   ],
+   "en": {
+    "name": "Disease-Focused Biotechnology",
+    "short": "Disease Focused",
+    "intro": "Some people choose a technology. Others choose a disease and use every tool available to beat it. This branch is organised by the medical problem: cancer, diabetes and metabolism, autoimmunity, neurodegeneration such as Alzheimer's and Parkinson's, and thousands of rare diseases. Working here means learning the biology of one disease deeply and bringing drugs, diagnostics and data together around it.",
+    "fit": "a specific disease matters to you, you love physiology and medicine, and you'd rather go deep than broad."
+   },
+   "he": {
+    "name": "ביוטכנולוגיה ממוקדת מחלות",
+    "short": "ממוקד מחלות",
+    "intro": "יש מי שבוחרים טכנולוגיה, ויש מי שבוחרים מחלה ומשתמשים בכל כלי אפשרי כדי לנצח אותה. הענף הזה מאורגן לפי הבעיה הרפואית: סרטן, סוכרת ומחלות מטבוליות, מחלות אוטואימוניות, מחלות ניווניות כמו אלצהיימר ופרקינסון, ואלפי מחלות נדירות. עבודה כאן פירושה ללמוד לעומק את הביולוגיה של מחלה אחת, ולחבר סביבה תרופות, אבחון ומידע.",
+    "fit": "מחלה מסוימת חשובה לכם, אתם אוהבים פיזיולוגיה ורפואה, ומעדיפים להעמיק ולא להתפזר."
+   },
+   "subs": [
+    {
+     "en": {
+      "name": "Oncology (Cancer)",
+      "desc": "Understanding how tumours grow and resist treatment, and finding ways to stop them."
+     },
+     "he": {
+      "name": "אונקולוגיה (סרטן)",
+      "desc": "הבנה איך גידולים גדלים ומפתחים עמידות, ופיתוח דרכים לעצור אותם."
+     }
+    },
+    {
+     "en": {
+      "name": "Diabetes & Metabolic Diseases",
+      "desc": "Diabetes, obesity and fatty liver: diseases of how the body handles energy.",
+      "s": "Diabetes & Metabolism"
+     },
+     "he": {
+      "name": "סוכרת ומחלות מטבוליות",
+      "desc": "סוכרת, השמנה וכבד שומני: מחלות של ניהול האנרגיה בגוף."
+     }
+    },
+    {
+     "en": {
+      "name": "Autoimmune Diseases",
+      "desc": "Conditions where the immune system attacks the body, like Crohn's, lupus and MS."
+     },
+     "he": {
+      "name": "מחלות אוטואימוניות",
+      "desc": "מצבים שבהם מערכת החיסון תוקפת את הגוף, כמו קרוהן, זאבת וטרשת נפוצה."
+     }
+    },
+    {
+     "en": {
+      "name": "Neurodegenerative Diseases",
+      "desc": "Alzheimer's, Parkinson's and ALS: protecting nerve cells from gradual loss.",
+      "s": "Neurodegeneration"
+     },
+     "he": {
+      "name": "מחלות נוירודגנרטיביות",
+      "desc": "אלצהיימר, פרקינסון ו-ALS: הגנה על תאי עצב מפני אובדן הדרגתי."
+     }
+    },
+    {
+     "en": {
+      "name": "Rare Diseases",
+      "desc": "Thousands of conditions that each affect few people, often genetic and untreated."
+     },
+     "he": {
+      "name": "מחלות נדירות",
+      "desc": "אלפי מחלות שכל אחת פוגעת במעט אנשים, לרוב גנטיות וללא טיפול."
+     }
+    }
+   ]
+  },
+  {
+   "id": "synbio",
+   "color": "#C98A12",
+   "map": [
+    "food",
+    "ai"
+   ],
+   "mapNote": {
+    "en": "The map has no separate synthetic-biology category yet. Most of these companies sit under foodtech & industrial bio and AI.",
+    "he": "במפה עדיין אין קטגוריה נפרדת לביולוגיה סינתטית. רוב החברות האלה נמצאות תחת פודטק וביולוגיה תעשייתית ותחת AI."
+   },
+   "en": {
+    "name": "Synthetic Biology & Bioengineering",
+    "short": "Synthetic Biology",
+    "intro": "Synthetic biology treats life as something you can engineer: design DNA on a computer, build it, test it in a cell, learn and repeat. Researchers rewire microbes to produce chemicals, design enzymes that work in harsh industrial conditions, and build genetic circuits that let cells sense and respond like tiny computers. It is the toolbox behind much of food, industrial and medical biotech.",
+    "fit": "you love molecular biology and genetics, think like an engineer, and enjoy building things that didn't exist before."
+   },
+   "he": {
+    "name": "ביולוגיה סינתטית והנדסה ביולוגית",
+    "short": "ביולוגיה סינתטית",
+    "intro": "ביולוגיה סינתטית מתייחסת לחיים כמשהו שאפשר להנדס: מתכננים DNA במחשב, בונים אותו, בודקים אותו בתא, לומדים וחוזרים חלילה. חוקרים \"מחווטים\" מחדש חיידקים כך שייצרו כימיקלים, מתכננים אנזימים שעובדים בתנאים תעשייתיים קשים, ובונים מעגלים גנטיים שמאפשרים לתאים לחוש ולהגיב כמו מחשבים זעירים. זו ארגז הכלים שמאחורי חלק גדול מהביוטכנולוגיה של המזון, התעשייה והרפואה.",
+    "fit": "אתם אוהבים ביולוגיה מולקולרית וגנטיקה, חושבים כמו מהנדסים ונהנים לבנות דברים שלא היו קודם."
+   },
+   "subs": [
+    {
+     "en": {
+      "name": "Protein Engineering",
+      "desc": "Changing a protein's sequence to make it more stable, active or specific."
+     },
+     "he": {
+      "name": "הנדסת חלבונים",
+      "desc": "שינוי רצף החלבון כדי שיהיה יציב, פעיל או ספציפי יותר."
+     }
+    },
+    {
+     "en": {
+      "name": "Enzyme Engineering",
+      "desc": "Designing enzymes for industry, medicine or breaking down plastics."
+     },
+     "he": {
+      "name": "הנדסת אנזימים",
+      "desc": "תכנון אנזימים לתעשייה, לרפואה או לפירוק פלסטיק."
+     }
+    },
+    {
+     "en": {
+      "name": "Metabolic Engineering",
+      "desc": "Rewiring a cell's metabolism so it produces a valuable compound."
+     },
+     "he": {
+      "name": "הנדסה מטבולית",
+      "desc": "שינוי חילוף החומרים של התא כך שייצר תרכובת בעלת ערך."
+     }
+    },
+    {
+     "en": {
+      "name": "Genetic Circuits",
+      "desc": "DNA 'logic' that lets cells sense signals and switch genes on or off."
+     },
+     "he": {
+      "name": "מעגלים גנטיים",
+      "desc": "\"לוגיקה\" של DNA שמאפשרת לתאים לחוש אותות ולהדליק או לכבות גנים."
+     }
+    },
+    {
+     "en": {
+      "name": "Engineered Biosystems",
+      "desc": "Whole designed organisms or cell communities built for a task.",
+      "s": "Engineered Systems"
+     },
+     "he": {
+      "name": "מערכות ביולוגיות מהונדסות",
+      "desc": "אורגניזמים שלמים או קהילות תאים שתוכננו למשימה מסוימת.",
+      "s": "מערכות מהונדסות"
+     }
+    }
+   ]
+  },
+  {
+   "id": "agri",
+   "color": "#4C9638",
+   "map": [
+    "food"
+   ],
+   "mapNote": {
+    "en": "On the map, agriculture companies are grouped with foodtech & industrial bio.",
+    "he": "במפה, חברות חקלאות מקובצות יחד עם פודטק וביולוגיה תעשייתית."
+   },
+   "en": {
+    "name": "Agricultural Biotechnology (AgriTech)",
+    "short": "AgriTech",
+    "intro": "Agricultural biotech helps crops produce more with less water, land and chemicals, a field Israel has led since it invented drip irrigation. It includes gene editing and genomic breeding for better crops, biological pesticides and fertilisers made from microbes instead of chemicals, and plants that survive heat and drought as the climate changes.",
+    "fit": "you enjoy genetics and plant science, care about climate and food security, and like work that reaches fields and farmers."
+   },
+   "he": {
+    "name": "ביוטכנולוגיה חקלאית (אגריטק)",
+    "short": "אגריטק",
+    "intro": "ביוטכנולוגיה חקלאית עוזרת לגידולים להניב יותר עם פחות מים, קרקע וכימיקלים, תחום שישראל מובילה מאז שהמציאה את ההשקיה בטפטוף. הוא כולל עריכה גנטית והשבחה גנומית של גידולים, הדברה ודישון ביולוגיים שמבוססים על מיקרואורגניזמים במקום כימיקלים, וצמחים ששורדים חום ובצורת בעולם שהאקלים שלו משתנה.",
+    "fit": "אתם אוהבים גנטיקה ומדעי הצמח, אכפת לכם מאקלים ומביטחון תזונתי, ורוצים עבודה שמגיעה לשדות ולחקלאים."
+   },
+   "subs": [
+    {
+     "en": {
+      "name": "Plant Genetic Engineering",
+      "desc": "Editing or adding genes in plants for yield, nutrition or resistance.",
+      "s": "Plant Engineering"
+     },
+     "he": {
+      "name": "הנדסה גנטית של צמחים",
+      "desc": "עריכה או הוספה של גנים בצמחים לשיפור יבול, ערך תזונתי או עמידות."
+     }
+    },
+    {
+     "en": {
+      "name": "Crop Improvement",
+      "desc": "Breeding and genomics to develop better varieties, faster."
+     },
+     "he": {
+      "name": "השבחת גידולים",
+      "desc": "טיפוח וגנומיקה לפיתוח זנים טובים יותר, מהר יותר."
+     }
+    },
+    {
+     "en": {
+      "name": "Biological Pesticides",
+      "desc": "Natural microbes and molecules that protect crops instead of chemical sprays."
+     },
+     "he": {
+      "name": "הדברה ביולוגית",
+      "desc": "מיקרואורגניזמים ומולקולות טבעיות שמגנים על היבול במקום ריסוס כימי."
+     }
+    },
+    {
+     "en": {
+      "name": "Biofertilizers",
+      "desc": "Microbes that help plants take up nutrients, so less chemical fertiliser is needed."
+     },
+     "he": {
+      "name": "דשנים ביולוגיים",
+      "desc": "מיקרואורגניזמים שעוזרים לצמח לקלוט מזון, כך שצריך פחות דשן כימי."
+     }
+    },
+    {
+     "en": {
+      "name": "Climate-Resilient Crops",
+      "desc": "Plants that tolerate drought, heat and salty soil."
+     },
+     "he": {
+      "name": "גידולים עמידים לאקלים",
+      "desc": "צמחים שעומדים בבצורת, בחום ובקרקע מלוחה."
+     }
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "color": "#DD7426",
+   "map": [
+    "food"
+   ],
+   "en": {
+    "name": "Food Biotechnology (FoodTech)",
+    "short": "FoodTech",
+    "intro": "FoodTech asks how to feed ten billion people without exhausting the planet. Israel is one of the world's leading hubs: cultivated meat grown from animal cells, dairy proteins made by microbes (precision fermentation), plant-based alternatives, and probiotics and enzymes that improve how food is made. The Technion's Faculty of Biotechnology and Food Engineering sits right at the centre of it.",
+    "fit": "you care about sustainability, enjoy food science and microbiology, and like fast-moving startups."
+   },
+   "he": {
+    "name": "ביוטכנולוגיה של מזון (פודטק)",
+    "short": "פודטק",
+    "intro": "פודטק שואל איך מאכילים עשרה מיליארד בני אדם בלי לכלות את כדור הארץ. ישראל היא אחד המרכזים המובילים בעולם בתחום: בשר מתורבת שגדל מתאים של בעלי חיים, חלבוני חלב שמיוצרים בידי מיקרואורגניזמים (תסיסה מדויקת), חלופות מהצומח, ופרוביוטיקה ואנזימים שמשפרים את ייצור המזון. הפקולטה להנדסת ביוטכנולוגיה ומזון בטכניון נמצאת ממש במרכז העשייה.",
+    "fit": "אכפת לכם מקיימות, אתם אוהבים מדעי המזון ומיקרוביולוגיה, ונמשכים לסטארט-אפים שזזים מהר."
+   },
+   "subs": [
+    {
+     "en": {
+      "name": "Cultivated Meat",
+      "desc": "Growing real animal meat from cells in bioreactors, without raising and slaughtering animals."
+     },
+     "he": {
+      "name": "בשר מתורבת",
+      "desc": "גידול בשר אמיתי מתאים בביוריאקטורים, בלי לגדל ולשחוט בעלי חיים."
+     }
+    },
+    {
+     "en": {
+      "name": "Alternative Proteins",
+      "desc": "Protein from plants, fungi, algae or insects that replaces animal products."
+     },
+     "he": {
+      "name": "חלבונים חלופיים",
+      "desc": "חלבון מצמחים, פטריות, אצות או חרקים שמחליף מוצרים מן החי."
+     }
+    },
+    {
+     "en": {
+      "name": "Precision Fermentation",
+      "desc": "Programming microbes to produce specific food proteins, such as whey or egg white."
+     },
+     "he": {
+      "name": "תסיסה מדויקת",
+      "desc": "תכנות מיקרואורגניזמים לייצר חלבוני מזון מסוימים, כמו חלבון מי גבינה או חלבון ביצה."
+     }
+    },
+    {
+     "en": {
+      "name": "Functional Foods (e.g., Probiotics)",
+      "desc": "Foods with an added health benefit, like live bacteria for gut health.",
+      "s": "Functional Foods"
+     },
+     "he": {
+      "name": "מזון פונקציונלי (כמו פרוביוטיקה)",
+      "desc": "מזון עם תועלת בריאותית נוספת, כמו חיידקים חיים לבריאות המעי.",
+      "s": "מזון פונקציונלי"
+     }
+    },
+    {
+     "en": {
+      "name": "Food Enzymes",
+      "desc": "Biological catalysts that improve baking, brewing, dairy and food processing."
+     },
+     "he": {
+      "name": "אנזימי מזון",
+      "desc": "זרזים ביולוגיים שמשפרים אפייה, תסיסה, מוצרי חלב ועיבוד מזון."
+     }
+    }
+   ]
+  },
+  {
+   "id": "cosmetic",
+   "color": "#C4508A",
+   "map": [
+    "food",
+    "regen"
+   ],
+   "mapNote": {
+    "en": "The map has no cosmetics category yet. The closest companies are under foodtech & industrial bio and biomaterials.",
+    "he": "במפה עדיין אין קטגוריה לקוסמטיקה. החברות הקרובות ביותר נמצאות תחת פודטק וביולוגיה תעשייתית ותחת ביו-חומרים."
+   },
+   "en": {
+    "name": "Cosmetic Biotechnology",
+    "short": "Cosmetic Biotech",
+    "intro": "Cosmetic biotech brings lab science to skin and hair care: active ingredients made by fermentation instead of extraction, collagen produced by engineered microbes or plants, and products designed around the skin microbiome. Development cycles are short and the consumer has the final word, so science, regulation and marketing work closely together.",
+    "fit": "you want to see your work on the shelf within a couple of years, and enjoy where chemistry, biology and consumers meet."
+   },
+   "he": {
+    "name": "ביוטכנולוגיה קוסמטית",
+    "short": "קוסמטיקה",
+    "intro": "ביוטכנולוגיה קוסמטית מביאה את מדע המעבדה לטיפוח העור והשיער: רכיבים פעילים שמיוצרים בתסיסה במקום במיצוי, קולגן שמיוצר בחיידקים או בצמחים מהונדסים, ומוצרים שמתוכננים סביב המיקרוביום של העור. מחזורי הפיתוח קצרים והצרכן הוא שקובע, ולכן מדע, רגולציה ושיווק עובדים כאן צמוד.",
+    "fit": "אתם רוצים לראות את העבודה שלכם על המדף תוך שנה-שנתיים, ונהנים מהמפגש בין כימיה, ביולוגיה וצרכנים."
+   },
+   "subs": [
+    {
+     "en": {
+      "name": "Bioactive Ingredients",
+      "desc": "Molecules with a proven biological effect on skin, such as peptides and antioxidants."
+     },
+     "he": {
+      "name": "רכיבים ביו-אקטיביים",
+      "desc": "מולקולות עם השפעה ביולוגית מוכחת על העור, כמו פפטידים ונוגדי חמצון."
+     }
+    },
+    {
+     "en": {
+      "name": "Skin Microbiome",
+      "desc": "The bacteria living on our skin, and products that keep that community healthy."
+     },
+     "he": {
+      "name": "מיקרוביום העור",
+      "desc": "החיידקים שחיים על העור שלנו, ומוצרים ששומרים על האיזון שלהם."
+     }
+    },
+    {
+     "en": {
+      "name": "Recombinant Collagen",
+      "desc": "Human-identical collagen made by engineered cells or plants instead of animal sources."
+     },
+     "he": {
+      "name": "קולגן רקומביננטי",
+      "desc": "קולגן זהה לאנושי שמיוצר בתאים או בצמחים מהונדסים במקום ממקור מן החי."
+     }
+    },
+    {
+     "en": {
+      "name": "Anti-Aging Technologies",
+      "desc": "Science-based ways to slow visible skin ageing, from cell signalling to UV repair.",
+      "s": "Anti-Aging"
+     },
+     "he": {
+      "name": "טכנולוגיות אנטי-אייג'ינג",
+      "desc": "גישות מבוססות מדע להאטת הזדקנות העור, מאיתות תאי ועד תיקון נזקי UV.",
+      "s": "אנטי-אייג'ינג"
+     }
+    },
+    {
+     "en": {
+      "name": "Fermentation-Derived Ingredients",
+      "desc": "Using microbes to brew ingredients more sustainably and consistently than extraction.",
+      "s": "Fermented Ingredients"
+     },
+     "he": {
+      "name": "רכיבים מתסיסה",
+      "desc": "שימוש במיקרואורגניזמים לייצור רכיבים באופן בר-קיימא ואחיד יותר ממיצוי."
+     }
+    }
+   ]
+  },
+  {
+   "id": "industrial",
+   "color": "#6A64CC",
+   "map": [
+    "food",
+    "tools"
+   ],
+   "en": {
+    "name": "Industrial Biotechnology & Biomanufacturing",
+    "short": "Industrial Biotech",
+    "intro": "Every biological product, whether a vaccine, an enzyme, an antibody or a dairy protein, has to be made at scale, reliably and cheaply. Industrial biotech is where biology meets engineering: growing microbes or cells in bioreactors, purifying what they make, and turning a protocol that works in a flask into a process that runs in 10,000-litre tanks. It is a natural home for biotechnology and chemical engineers.",
+    "fit": "you enjoy engineering problems such as yield, cost and scale, and like seeing a process run in the real world."
+   },
+   "he": {
+    "name": "ביוטכנולוגיה תעשייתית וייצור ביולוגי",
+    "short": "ביוטק תעשייתי",
+    "intro": "כל מוצר ביולוגי, בין אם חיסון, אנזים, נוגדן או חלבון חלב, צריך להיות מיוצר בקנה מידה גדול, באמינות ובזול. ביוטכנולוגיה תעשייתית היא המקום שבו ביולוגיה פוגשת הנדסה: גידול חיידקים או תאים בביוריאקטורים, טיהור מה שהם מייצרים, והפיכת פרוטוקול שעובד בארלנמייר לתהליך שרץ במכלים של 10,000 ליטר. זה בית טבעי למהנדסי ביוטכנולוגיה ולמהנדסים כימיים.",
+    "fit": "אתם נהנים מבעיות הנדסיות כמו נצילות, עלות וקנה מידה, ואוהבים לראות תהליך עובד בעולם האמיתי."
+   },
+   "subs": [
+    {
+     "en": {
+      "name": "Bioreactors & Fermentation",
+      "desc": "Growing microbes or cells under tightly controlled conditions to make a product.",
+      "s": "Bioreactors"
+     },
+     "he": {
+      "name": "ביוריאקטורים ותסיסה",
+      "desc": "גידול חיידקים או תאים בתנאים מבוקרים כדי לייצר מוצר."
+     }
+    },
+    {
+     "en": {
+      "name": "Upstream & Downstream Processing",
+      "desc": "Upstream grows the cells; downstream separates and purifies what they made.",
+      "s": "Up/Downstream"
+     },
+     "he": {
+      "name": "עיבוד במעלה ובמורד הזרם",
+      "desc": "במעלה הזרם מגדלים את התאים, ובמורד הזרם מפרידים ומטהרים את מה שייצרו.",
+      "s": "עיבוד במעלה/מורד הזרם"
+     }
+    },
+    {
+     "en": {
+      "name": "Recombinant Protein Production",
+      "desc": "Making a protein such as insulin, an enzyme or an antibody in an engineered host organism.",
+      "s": "Recombinant Proteins"
+     },
+     "he": {
+      "name": "ייצור חלבונים רקומביננטיים",
+      "desc": "ייצור חלבון כמו אינסולין, אנזים או נוגדן באורגניזם מאכסן מהונדס.",
+      "s": "חלבונים רקומביננטיים"
+     }
+    },
+    {
+     "en": {
+      "name": "Biomaterials",
+      "desc": "Materials made by or from biology, like bioplastics, silk proteins and bio-based fibres."
+     },
+     "he": {
+      "name": "ביו-חומרים",
+      "desc": "חומרים שמיוצרים בידי מערכות ביולוגיות או מהן, כמו ביו-פלסטיק, חלבוני משי וסיבים ביולוגיים."
+     }
+    },
+    {
+     "en": {
+      "name": "Scale-Up & Manufacturing",
+      "desc": "Taking a process from bench to pilot to full commercial production under quality rules."
+     },
+     "he": {
+      "name": "הגדלת קנה מידה וייצור",
+      "desc": "העברת תהליך מהמעבדה לפיילוט ועד ייצור מסחרי מלא, לפי כללי איכות."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dx",
+   "color": "#1F8BB3",
+   "map": [
+    "dx"
+   ],
+   "en": {
+    "name": "Diagnostics & Biomarkers",
+    "short": "Diagnostics",
+    "intro": "Diagnostics answer the question every treatment depends on: what exactly is wrong, and how early can we know? The field spans PCR and sequencing tests, blood tests that detect tumour DNA (liquid biopsy), and the search for biomarkers, molecules whose levels reveal a disease or predict who will respond to a drug. Products reach patients faster than new drugs do, and the work sits between the lab, the clinic and data.",
+    "fit": "you like precise measurement, want your work to reach patients within a few years, and enjoy mixing lab work with data."
+   },
+   "he": {
+    "name": "אבחון וסמנים ביולוגיים",
+    "short": "אבחון",
+    "intro": "אבחון עונה על השאלה שכל טיפול תלוי בה: מה בדיוק לא תקין, וכמה מוקדם אפשר לדעת? התחום כולל בדיקות PCR וריצוף, בדיקות דם שמזהות DNA של גידול (ביופסיה נוזלית), וחיפוש אחר סמנים ביולוגיים, מולקולות שהרמה שלהן מגלה מחלה או מנבאת מי יגיב לתרופה. מוצרי אבחון מגיעים למטופלים מהר יותר מתרופות חדשות, והעבודה נעה בין המעבדה, המרפאה והמידע.",
+    "fit": "אתם אוהבים מדידה מדויקת, רוצים שהעבודה תגיע למטופלים תוך כמה שנים, ונהנים לשלב עבודת מעבדה עם ניתוח מידע."
+   },
+   "subs": [
+    {
+     "en": {
+      "name": "Molecular Diagnostics",
+      "desc": "Tests that read DNA, RNA or proteins, such as PCR and sequencing panels."
+     },
+     "he": {
+      "name": "אבחון מולקולרי",
+      "desc": "בדיקות שקוראות DNA, RNA או חלבונים, כמו PCR ופאנלים של ריצוף."
+     }
+    },
+    {
+     "en": {
+      "name": "Liquid Biopsy",
+      "desc": "Finding cancer signals in a simple blood draw instead of a tissue biopsy."
+     },
+     "he": {
+      "name": "ביופסיה נוזלית",
+      "desc": "זיהוי סימנים לסרטן בבדיקת דם פשוטה במקום בביופסיה מרקמה."
+     }
+    },
+    {
+     "en": {
+      "name": "Genetic Testing",
+      "desc": "Reading a person's genes to find inherited risk or the cause of a rare disease."
+     },
+     "he": {
+      "name": "בדיקות גנטיות",
+      "desc": "קריאת הגנים של אדם כדי לזהות סיכון תורשתי או את הגורם למחלה נדירה."
+     }
+    },
+    {
+     "en": {
+      "name": "Biomarker Discovery",
+      "desc": "Searching for measurable molecules that signal disease or predict drug response."
+     },
+     "he": {
+      "name": "גילוי סמנים ביולוגיים",
+      "desc": "חיפוש מולקולות מדידות שמסמנות מחלה או מנבאות תגובה לתרופה."
+     }
+    },
+    {
+     "en": {
+      "name": "Early Disease Detection",
+      "desc": "Screening tools that catch disease before symptoms, when it is easiest to treat.",
+      "s": "Early Detection"
+     },
+     "he": {
+      "name": "גילוי מוקדם של מחלות",
+      "desc": "כלי סקר שמזהים מחלה לפני התסמינים, כשהכי קל לטפל בה."
+     }
+    }
+   ]
+  },
+  {
+   "id": "therapies",
+   "color": "#8A56C4",
+   "map": [
+    "cgt",
+    "regen"
+   ],
+   "en": {
+    "name": "Advanced Therapies",
+    "short": "Advanced Therapies",
+    "intro": "Instead of a pill that blocks one protein, advanced therapies use living cells, genes or RNA as the medicine itself. A patient's own immune cells can be engineered to hunt cancer (CAR-T), a missing gene can be delivered by a harmless virus, and mRNA can instruct the body to make its own treatment. These are some of the fastest-moving areas in medicine, and Israeli hospitals and startups are active in all of them.",
+    "fit": "you love cell and molecular biology, want to work on the frontier of medicine, and don't mind long, highly regulated development."
+   },
+   "he": {
+    "name": "טיפולים מתקדמים",
+    "short": "טיפולים מתקדמים",
+    "intro": "במקום גלולה שחוסמת חלבון אחד, טיפולים מתקדמים משתמשים בתאים חיים, בגנים או ב-RNA בתור התרופה עצמה. אפשר להנדס את תאי מערכת החיסון של המטופל כך שיצודו סרטן (CAR-T), להחדיר גן חסר בעזרת נגיף לא מזיק, ולהשתמש ב-mRNA כדי להורות לגוף לייצר את הטיפול בעצמו. אלה מהתחומים שמתקדמים הכי מהר ברפואה, ובתי חולים וסטארט-אפים בישראל פעילים בכולם.",
+    "fit": "אתם אוהבים ביולוגיה של התא וביולוגיה מולקולרית, רוצים לעבוד בחזית הרפואה, ולא נרתעים מפיתוח ארוך ומפוקח."
+   },
+   "subs": [
+    {
+     "en": {
+      "name": "Gene Therapy",
+      "desc": "Delivering a working copy of a gene, or editing a faulty one, to fix disease at its root."
+     },
+     "he": {
+      "name": "ריפוי גנטי",
+      "desc": "החדרת עותק תקין של גן, או תיקון גן פגום, כדי לטפל במחלה בשורשה."
+     }
+    },
+    {
+     "en": {
+      "name": "Cell Therapy (e.g., CAR-T)",
+      "desc": "Engineering living cells, often the patient's own immune cells, and giving them back as a treatment.",
+      "s": "Cell Therapy (CAR-T)"
+     },
+     "he": {
+      "name": "טיפול תאי (כמו CAR-T)",
+      "desc": "הנדסת תאים חיים, לרוב תאי החיסון של המטופל עצמו, והחזרתם אליו כטיפול.",
+      "s": "טיפול תאי (CAR-T)"
+     }
+    },
+    {
+     "en": {
+      "name": "Immunotherapy",
+      "desc": "Training or unleashing the immune system to fight cancer and other diseases."
+     },
+     "he": {
+      "name": "אימונותרפיה",
+      "desc": "אימון או שחרור של מערכת החיסון כדי שתילחם בסרטן ובמחלות אחרות."
+     }
+    },
+    {
+     "en": {
+      "name": "RNA Therapeutics",
+      "desc": "mRNA, siRNA and antisense drugs that switch genes off or make the body produce a protein."
+     },
+     "he": {
+      "name": "תרופות RNA",
+      "desc": "תרופות mRNA, siRNA ואנטיסנס שמשתיקות גנים או גורמות לגוף לייצר חלבון."
+     }
+    },
+    {
+     "en": {
+      "name": "Regenerative Medicine",
+      "desc": "Stem cells, tissue engineering and biomaterials that repair or replace damaged tissue."
+     },
+     "he": {
+      "name": "רפואה רגנרטיבית",
+      "desc": "תאי גזע, הנדסת רקמות וביו-חומרים שמתקנים או מחליפים רקמה פגועה."
+     }
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "en": {
+    "q": "What first drew you to biotech?",
+    "hint": "Pick the one closest to what made you curious."
+   },
+   "he": {
+    "q": "מה משך אתכם לביוטק מלכתחילה?",
+    "hint": "בחרו את מה שהכי קרוב למה שסקרן אתכם."
+   },
+   "options": [
+    {
+     "en": "Helping patients with diseases that have no good treatment",
+     "he": "לעזור לחולים במחלות שאין להן טיפול טוב",
+     "w": {
+      "therapies": 3,
+      "disease": 3,
+      "pharma": 2,
+      "dx": 1
+     }
+    },
+    {
+     "en": "Catching disease early, before it's too late",
+     "he": "לגלות מחלות מוקדם, לפני שמאוחר מדי",
+     "w": {
+      "dx": 3,
+      "disease": 1,
+      "bioinfo": 1
+     }
+    },
+    {
+     "en": "Finding hidden patterns in huge amounts of data",
+     "he": "למצוא דפוסים נסתרים בכמויות עצומות של מידע",
+     "w": {
+      "bioinfo": 3,
+      "dx": 1,
+      "synbio": 1
+     }
+    },
+    {
+     "en": "Designing and building new biological systems",
+     "he": "לתכנן ולבנות מערכות ביולוגיות חדשות",
+     "w": {
+      "synbio": 3,
+      "industrial": 2,
+      "therapies": 1,
+      "food": 1
+     }
+    },
+    {
+     "en": "Feeding the world and protecting the planet",
+     "he": "להאכיל את העולם ולשמור על כדור הארץ",
+     "w": {
+      "food": 3,
+      "agri": 3,
+      "industrial": 1,
+      "synbio": 1
+     }
+    },
+    {
+     "en": "Products that people use every day",
+     "he": "מוצרים שאנשים משתמשים בהם כל יום",
+     "w": {
+      "cosmetic": 3,
+      "food": 2,
+      "industrial": 1
+     }
+    }
+   ]
+  },
+  {
+   "en": {
+    "q": "Where would you most like to spend your working day?",
+    "hint": "Think about the setting, not the topic."
+   },
+   "he": {
+    "q": "איפה הייתם רוצים לבלות את יום העבודה?",
+    "hint": "חשבו על הסביבה, לא על הנושא."
+   },
+   "options": [
+    {
+     "en": "At the lab bench, running experiments",
+     "he": "ליד שולחן המעבדה, מריצים ניסויים",
+     "w": {
+      "synbio": 3,
+      "therapies": 2,
+      "pharma": 2,
+      "disease": 2,
+      "cosmetic": 1,
+      "food": 1,
+      "dx": 1
+     }
+    },
+    {
+     "en": "At a computer, writing code and building models",
+     "he": "מול מחשב, כותבים קוד ובונים מודלים",
+     "w": {
+      "bioinfo": 3,
+      "dx": 1,
+      "synbio": 1
+     }
+    },
+    {
+     "en": "Close to the clinic and to patients",
+     "he": "קרוב למרפאה ולמטופלים",
+     "w": {
+      "dx": 3,
+      "disease": 2,
+      "therapies": 2,
+      "pharma": 1
+     }
+    },
+    {
+     "en": "In a pilot plant or factory, scaling things up",
+     "he": "במפעל פיילוט או בייצור, מגדילים קנה מידה",
+     "w": {
+      "industrial": 3,
+      "food": 2,
+      "cosmetic": 2,
+      "pharma": 1
+     }
+    },
+    {
+     "en": "In greenhouses and out in the field",
+     "he": "בחממות ובשטח",
+     "w": {
+      "agri": 3,
+      "food": 1
+     }
+    },
+    {
+     "en": "A mix: some lab, some computer",
+     "he": "שילוב: קצת מעבדה, קצת מחשב",
+     "w": {
+      "bioinfo": 2,
+      "synbio": 2,
+      "dx": 2,
+      "therapies": 1,
+      "pharma": 1
+     }
+    }
+   ]
+  },
+  {
+   "en": {
+    "q": "Which kind of problem do you enjoy solving?",
+    "hint": "The question you'd happily think about on a Friday afternoon."
+   },
+   "he": {
+    "q": "איזה סוג בעיה אתם נהנים לפתור?",
+    "hint": "השאלה שהייתם חושבים עליה בכיף בשישי בצהריים."
+   },
+   "options": [
+    {
+     "en": "Why does this disease happen, and how do we stop it?",
+     "he": "למה המחלה הזאת קורית, ואיך עוצרים אותה?",
+     "w": {
+      "disease": 3,
+      "therapies": 2,
+      "pharma": 2
+     }
+    },
+    {
+     "en": "How do we make this 1,000 times bigger and cheaper?",
+     "he": "איך עושים את זה גדול פי 1,000 וזול יותר?",
+     "w": {
+      "industrial": 3,
+      "food": 2,
+      "pharma": 1,
+      "cosmetic": 1
+     }
+    },
+    {
+     "en": "What is this data trying to tell us?",
+     "he": "מה המידע הזה מנסה להגיד לנו?",
+     "w": {
+      "bioinfo": 3,
+      "dx": 2
+     }
+    },
+    {
+     "en": "How do I rewire this cell to do something new?",
+     "he": "איך \"מחווטים\" מחדש תא כדי שיעשה משהו חדש?",
+     "w": {
+      "synbio": 3,
+      "therapies": 1,
+      "agri": 1,
+      "industrial": 1
+     }
+    },
+    {
+     "en": "Will people want this, and how do we get it to them?",
+     "he": "האם אנשים ירצו את זה, ואיך זה יגיע אליהם?",
+     "w": {
+      "cosmetic": 3,
+      "food": 2,
+      "agri": 1
+     }
+    },
+    {
+     "en": "How do we measure something precisely and reliably?",
+     "he": "איך מודדים משהו בדיוק ובאמינות?",
+     "w": {
+      "dx": 3,
+      "pharma": 1,
+      "industrial": 1
+     }
+    }
+   ]
+  },
+  {
+   "en": {
+    "q": "Which courses did you enjoy most?",
+    "hint": "Choose the closest match, even if it's not perfect."
+   },
+   "he": {
+    "q": "מאילו קורסים נהניתם הכי הרבה?",
+    "hint": "בחרו את הקרוב ביותר, גם אם הוא לא מדויק."
+   },
+   "options": [
+    {
+     "en": "Biology, physiology, immunology",
+     "he": "ביולוגיה, פיזיולוגיה, אימונולוגיה",
+     "w": {
+      "disease": 3,
+      "therapies": 3,
+      "pharma": 1,
+      "dx": 1
+     }
+    },
+    {
+     "en": "Organic chemistry and biochemistry",
+     "he": "כימיה אורגנית וביוכימיה",
+     "w": {
+      "pharma": 3,
+      "cosmetic": 2,
+      "industrial": 1
+     }
+    },
+    {
+     "en": "Genetics and molecular biology",
+     "he": "גנטיקה וביולוגיה מולקולרית",
+     "w": {
+      "synbio": 3,
+      "therapies": 2,
+      "agri": 2,
+      "dx": 1
+     }
+    },
+    {
+     "en": "Programming, statistics, math",
+     "he": "תכנות, סטטיסטיקה, מתמטיקה",
+     "w": {
+      "bioinfo": 3,
+      "dx": 1,
+      "synbio": 1
+     }
+    },
+    {
+     "en": "Reactors, transport phenomena, process engineering",
+     "he": "ריאקטורים, תופעות מעבר, הנדסת תהליכים",
+     "w": {
+      "industrial": 3,
+      "food": 2,
+      "pharma": 1
+     }
+    },
+    {
+     "en": "Food science, nutrition, microbiology",
+     "he": "מדעי המזון, תזונה, מיקרוביולוגיה",
+     "w": {
+      "food": 3,
+      "cosmetic": 1,
+      "industrial": 1,
+      "agri": 1
+     }
+    },
+    {
+     "en": "Plant science and ecology",
+     "he": "מדעי הצמח ואקולוגיה",
+     "w": {
+      "agri": 3,
+      "food": 1
+     }
+    }
+   ]
+  },
+  {
+   "en": {
+    "q": "How do you feel about long timelines and strict regulation?",
+    "hint": "A new drug can take 10–15 years and several rounds of clinical trials. A food or cosmetic product can launch in 1–3 years."
+   },
+   "he": {
+    "q": "מה אתם מרגישים לגבי לוחות זמנים ארוכים ורגולציה מחמירה?",
+    "hint": "תרופה חדשה יכולה לקחת 10–15 שנים וכמה סבבים של ניסויים קליניים. מוצר מזון או קוסמטיקה יכול לצאת לשוק תוך 1–3 שנים."
+   },
+   "options": [
+    {
+     "en": "Bring it on: I want high-stakes, rigorous science",
+     "he": "קדימה: אני רוצה מדע קפדני עם הרבה על הכף",
+     "w": {
+      "pharma": 3,
+      "therapies": 3,
+      "disease": 2,
+      "dx": 1
+     }
+    },
+    {
+     "en": "Somewhere in the middle is fine",
+     "he": "משהו באמצע זה בסדר",
+     "w": {
+      "dx": 2,
+      "agri": 2,
+      "bioinfo": 2,
+      "synbio": 2,
+      "industrial": 1
+     }
+    },
+    {
+     "en": "I'd rather see my work reach people fast",
+     "he": "אני מעדיף/ה לראות את העבודה מגיעה לאנשים מהר",
+     "w": {
+      "cosmetic": 3,
+      "food": 3,
+      "industrial": 2,
+      "bioinfo": 1
+     }
+    }
+   ]
+  },
+  {
+   "en": {
+    "q": "Which impact would make you proudest?",
+    "hint": "Imagine looking back in ten years."
+   },
+   "he": {
+    "q": "איזו השפעה הכי הייתה מגאה אתכם?",
+    "hint": "דמיינו שאתם מסתכלים אחורה בעוד עשר שנים."
+   },
+   "options": [
+    {
+     "en": "A patient who got better because of my work",
+     "he": "מטופל שהחלים בזכות העבודה שלי",
+     "w": {
+      "therapies": 3,
+      "disease": 3,
+      "pharma": 2
+     }
+    },
+    {
+     "en": "A test that saved someone by finding disease early",
+     "he": "בדיקה שהצילה מישהו כי גילתה מחלה מוקדם",
+     "w": {
+      "dx": 3,
+      "disease": 1
+     }
+    },
+    {
+     "en": "Food that needs less land, water and emissions",
+     "he": "מזון שצריך פחות קרקע, מים ופליטות",
+     "w": {
+      "food": 3,
+      "agri": 2,
+      "industrial": 1
+     }
+    },
+    {
+     "en": "Crops that survive drought and heat",
+     "he": "גידולים ששורדים בצורת וחום",
+     "w": {
+      "agri": 3,
+      "synbio": 1
+     }
+    },
+    {
+     "en": "A tool or algorithm that thousands of scientists use",
+     "he": "כלי או אלגוריתם שאלפי מדענים משתמשים בו",
+     "w": {
+      "bioinfo": 3,
+      "synbio": 2
+     }
+    },
+    {
+     "en": "A product I can see on store shelves",
+     "he": "מוצר שאני רואה על מדפי החנויות",
+     "w": {
+      "cosmetic": 3,
+      "food": 2,
+      "industrial": 1
+     }
+    }
+   ]
+  },
+  {
+   "en": {
+    "q": "Which workplace sounds most like you?",
+    "hint": "It's fine to pick 'not sure yet'."
+   },
+   "he": {
+    "q": "איזה מקום עבודה נשמע הכי מתאים לכם?",
+    "hint": "זה בסדר לבחור \"עוד לא יודע/ת\"."
+   },
+   "options": [
+    {
+     "en": "A fast, early-stage startup",
+     "he": "סטארט-אפ צעיר שזז מהר",
+     "w": {
+      "synbio": 2,
+      "food": 2,
+      "bioinfo": 2,
+      "cosmetic": 1,
+      "therapies": 1
+     }
+    },
+    {
+     "en": "A large company with big resources",
+     "he": "חברה גדולה עם הרבה משאבים",
+     "w": {
+      "pharma": 3,
+      "industrial": 2,
+      "agri": 1,
+      "cosmetic": 1
+     }
+    },
+    {
+     "en": "A hospital or medical centre",
+     "he": "בית חולים או מרכז רפואי",
+     "w": {
+      "dx": 3,
+      "disease": 2,
+      "therapies": 1
+     }
+    },
+    {
+     "en": "An academic research lab",
+     "he": "מעבדת מחקר אקדמית",
+     "w": {
+      "disease": 2,
+      "synbio": 2,
+      "bioinfo": 2,
+      "therapies": 1
+     }
+    },
+    {
+     "en": "Not sure yet",
+     "he": "עוד לא יודע/ת",
+     "w": {}
+    }
+   ]
+  }
+ ]
+}

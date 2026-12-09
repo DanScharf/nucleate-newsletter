@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Biotech universe · Nucleate – Technion Branch</title>
+<meta name="description" content="Explore the 10 fields of biotechnology and their sub-fields, or answer 7 short questions to find the field that suits you best.">
+<meta name="theme-color" content="#10223B">
+<link rel="icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Hebrew:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Same design tokens as public.html and map.html */
+:root{--bg:#F3F6F9;--surface:#fff;--sunk:#E9EEF3;--ink:#0F1D2E;--muted:#58697C;--line:#D8E0E8;--band:#10223B;--band-2:#16304F;--band-ink:#EAF2FA;--band-muted:#9FB3C8;
+  --accent:#0C8C7E;--accent-ink:#fff;--accent-soft:#DCF2EE;--coral:#D9503B;--gold:#E2A93B;--helix-a:#36C3B0;--helix-b:#F2735E;--shadow:0 1px 2px rgba(15,29,46,.06),0 8px 24px rgba(15,29,46,.06);
+  --display:"Bricolage Grotesque","IBM Plex Sans",system-ui,sans-serif;--body:"IBM Plex Sans","IBM Plex Sans Hebrew",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0A121C;--surface:#111C29;--sunk:#0D1722;--ink:#E5EDF5;--muted:#8FA1B4;--line:#223142;--band:#08111C;--band-2:#0F1E30;--accent:#3CCFBC;--accent-ink:#06201C;--accent-soft:#0F302C;--coral:#FF7C66;--shadow:0 1px 2px rgba(0,0,0,.3);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0A121C;--surface:#111C29;--sunk:#0D1722;--ink:#E5EDF5;--muted:#8FA1B4;--line:#223142;--band:#08111C;--band-2:#0F1E30;--accent:#3CCFBC;--accent-ink:#06201C;--accent-soft:#0F302C;--coral:#FF7C66;--shadow:0 1px 2px rgba(0,0,0,.3);color-scheme:dark}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 var(--body)} [hidden]{display:none!important}
+a{color:var(--accent)} :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));max-width:1180px;margin:0 auto}
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--band) 92%,transparent);backdrop-filter:blur(10px);color:var(--band-ink);border-bottom:1px solid rgba(255,255,255,.08);padding-top:env(safe-area-inset-top,0px)}
+.top .wrap{display:flex;align-items:center;gap:14px;height:60px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--band-ink);text-decoration:none;font-family:var(--display);font-weight:800;font-size:17px;white-space:nowrap}
+.brand img{width:28px;height:28px;border-radius:7px} .brand small{font-family:var(--mono);font-weight:500;font-size:10.5px;letter-spacing:.12em;color:var(--band-muted);display:block;line-height:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:9px 15px;border-radius:10px;cursor:pointer;font:inherit;font-weight:600;text-decoration:none;white-space:nowrap}
+.btn:hover{border-color:var(--accent)} .btn.pri{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn.wa{background:#25D366;border-color:#25D366;color:#062B16;font-weight:600} .top .btn.wa{padding:7px 12px;font-size:13.5px}
+.btn.ghost{background:transparent}
+.eyebrow{font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;color:var(--accent);text-transform:uppercase}
+footer{color:var(--muted);font-size:13px;padding-block:28px 40px;display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between}
+</style>
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="universe.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="public.html"><img src="icon-192.png" alt=""><span>Nucleate<small>TECHNION BRANCH</small></span></a>
+  <nav class="mainnav" aria-label="Main"><a href="public.html"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M8 9h5M8 13h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="l">Newsletter</span><span class="s">Newsletter</span></a><a href="map.html"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5" fill="currentColor"/></svg><span class="l">Ecosystem map</span><span class="s">Map</span></a><a href="sun.html" aria-current="page"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="l">Biotech universe</span><span class="s">Universe</span></a></nav>
+  <a class="btn wa" href="https://chat.whatsapp.com/G3W1YmnVYJpI4gkq1LAKXu" target="_blank" rel="noopener"><span class="l">Join on WhatsApp</span><span class="s">Join</span></a>
+</div></header>
+
+<main class="wrap" id="u"><noscript><p>The biotech universe needs JavaScript.</p></noscript></main>
+
+<footer class="wrap"><span>Nucleate – Technion Branch</span><span><a href="public.html">Newsletter</a> · <a href="map.html">Ecosystem map</a> · <a href="sun.html">Biotech universe</a> · <a href="public.html#suggest">Suggest</a> · <a href="./">Team sign-in</a></span></footer>
+<script src="universe.js"></script>
+</body>
+</html>

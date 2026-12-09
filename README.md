@@ -13,6 +13,8 @@ The site files are hosted on GitHub Pages. The data and Google sign-in live in F
 | `firebase-config.js` | Which Firebase project to use. **Don't change it** |
 | `public.html` | Public page: published issues, upcoming events, suggestion form |
 | `map.html`, `ecosystem-map.js`, `ecosystem-map.css`, `israel-biotech.json`, `israel-region.topo.json` | Public ecosystem map page (see below) |
+| `sun.html`, `universe.js`, `universe.css`, `biotech-universe.json` | Public "Biotech universe" page: the sun of biotech fields + the quiz (see below) |
+| `site.css` | Shared header, main menu and text styles for the three public pages |
 | `manifest.webmanifest`, `sw.js`, `icon-192.png`, `icon-512.png` | Let people install the site on their phone |
 | `firestore.rules` | Security rules. Paste into Firebase → Firestore → Rules (not needed on GitHub) |
 
@@ -36,6 +38,12 @@ Uploading new files never deletes data. The data lives in Firebase, not on GitHu
 - Changes show up within about 10 minutes (GitHub Pages caching), then hard-refresh.
 - The map loads d3 and topojson-client from cdn.jsdelivr.net (pinned versions). Visitors choose English or Hebrew with the EN / עב switch; the choice is remembered in the browser.
 
+## Biotech universe (public page)
+- `sun.html` (`https://danscharf.github.io/nucleate-newsletter/sun.html`). Shows biotechnology as a sun: 10 fields, each with 5 sub-fields. Visitors can explore the whole sun, tap a field to read about it, or answer 7 questions ("Help me choose") to get their top 3 fields. EN / עב switch is shared with the map.
+- **All the text is in `biotech-universe.json`.** Each field has `id`, `color`, `map` (which map categories its "See companies on the map" button opens, e.g. `["cgt","regen"]`), optional `mapNote`, and `en`/`he` with `name`, `short` (the label inside the circle), `intro`, `fit`. Each of its `subs` has `en`/`he` with `name`, `desc` and optional `s` (a shorter label for the sun).
+- **Questions:** each question has `en`/`he` (`q`, `hint`) and `options`. Each option has the text in `en`/`he` and `w`: how many points (0–3) it gives each field, e.g. `{"food": 3, "agri": 2}`. An option with `"w": {}` counts as "skip".
+- Links: `sun.html#food` opens a field directly, `sun.html#quiz` opens the questions. The map accepts `map.html?cat=food,ai` to show only those categories.
+
 ## Roles
 - **Owner** (scharfdan2000@gmail.com): always an admin. Set in `firestore.rules` and `firebase-backend.js`.
 - **Admins:** edit or delete anything, send issues, manage sources, settings, backups and the team list.
@@ -45,6 +53,8 @@ Uploading new files never deletes data. The data lives in Firebase, not on GitHu
 ## Addresses
 - Team site: `https://danscharf.github.io/nucleate-newsletter/`
 - Public page: `https://danscharf.github.io/nucleate-newsletter/public.html`
+- Ecosystem map: `https://danscharf.github.io/nucleate-newsletter/map.html`
+- Biotech universe: `https://danscharf.github.io/nucleate-newsletter/sun.html`
 
 ## Security notes
 - The Firebase API key in `firebase-config.js` is public by design. GitHub may flag it; close that alert as "False positive".

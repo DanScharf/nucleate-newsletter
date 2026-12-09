@@ -108,12 +108,13 @@ input:focus,textarea:focus{border-color:var(--accent);outline:none;box-shadow:0 
 footer{color:var(--muted);font-size:13px;padding-block:28px 40px;display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;z-index:50;font-size:14px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
 </style>
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
 <header class="top"><div class="wrap">
   <a class="brand" href="public.html"><img src="icon-192.png" alt=""><span>Nucleate<small>TECHNION BRANCH</small></span></a>
-  <nav class="toplinks" aria-label="Sections"><a href="public.html#newsletter">Newsletter</a><a href="public.html#events">Coming up</a><a href="map.html" aria-current="page">Ecosystem map</a><a href="public.html#suggest">Suggest</a></nav>
-  <a class="btn wa" href="https://chat.whatsapp.com/G3W1YmnVYJpI4gkq1LAKXu" target="_blank" rel="noopener">Join on WhatsApp</a>
+  <nav class="mainnav" aria-label="Main"><a href="public.html"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M8 9h5M8 13h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="l">Newsletter</span><span class="s">Newsletter</span></a><a href="map.html" aria-current="page"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5" fill="currentColor"/></svg><span class="l">Ecosystem map</span><span class="s">Map</span></a><a href="sun.html"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="l">Biotech universe</span><span class="s">Universe</span></a></nav>
+  <a class="btn wa" href="https://chat.whatsapp.com/G3W1YmnVYJpI4gkq1LAKXu" target="_blank" rel="noopener"><span class="l">Join on WhatsApp</span><span class="s">Join</span></a>
 </div></header>
 
 <main class="wrap">
@@ -121,7 +122,7 @@ footer{color:var(--muted);font-size:13px;padding-block:28px 40px;display:flex;ga
     <div id="nbm" data-base="./" data-heading="1"><noscript><p class="sub">The ecosystem map needs JavaScript.</p></noscript></div>
   </section>
 </main>
-<footer class="wrap"><span>Nucleate – Technion Branch</span><span><a href="public.html">Home</a> · <a href="public.html#newsletter">Newsletter</a> · <a href="public.html#suggest">Suggest</a> · <a href="./">Team sign-in</a></span></footer>
+<footer class="wrap"><span>Nucleate – Technion Branch</span><span><a href="public.html">Newsletter</a> · <a href="map.html">Ecosystem map</a> · <a href="sun.html">Biotech universe</a> · <a href="public.html#suggest">Suggest</a> · <a href="./">Team sign-in</a></span></footer>
 
 <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
