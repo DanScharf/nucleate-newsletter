@@ -165,7 +165,7 @@ async function purgeOld(){ if(S.purged||!isAdmin()) return; S.purged=true; const
 
 const whenExists = (col,id) => new Promise(res=>{ let n=0; const tick=()=>{ if(S[col].some(x=>x.id===id)||++n>40) return res(); setTimeout(tick,50); }; tick(); });
 // ───────── render loop ─────────
-window.__APP_BUILD="202611121400";
+window.__APP_BUILD="202612091800";
 let raf=0, renderFails=0; function render(){ cancelAnimationFrame(raf); raf=requestAnimationFrame(()=>{ try{ doRender(); renderFails=0; }catch(err){ console.error(err); if(++renderFails<3) return; const m=$("#main"); if(m) m.innerHTML=`<div class="empty"><b>Something went wrong showing this page</b>Try a hard refresh (Cmd+Shift+R on Mac, Ctrl+Shift+R on Windows). If it keeps happening, send a screenshot of this message to Dan.<br><br><code style="font-size:12px">${esc(String(err&&err.message||err))}</code><br><br><button class="btn pri" onclick="location.reload()">Reload</button></div>`; } }); }
 const NAV=[["home","Home",[]],["news","Newsletter",[["board","Pipeline"],["issue","This issue"],["sources","Sources"],["inbox","Suggestions"],["archive","Archive"]]],["events","Events",[["events","Event planner"],["calendar","Calendar"]]],["team","Team",[["tasks","Tasks"],["contacts","Contacts"],["team","People & access"]]]];
 const sectionOf = v => v==="home"?"home":["board","issue","sources","inbox","archive","places"].includes(v)?"news":["events","event","calendar"].includes(v)?"events":["tasks","contacts","team"].includes(v)?"team":"";
@@ -200,6 +200,7 @@ function doRender(){
   m.querySelectorAll("input,textarea,select").forEach(el=>{ const k=fieldKey(el); if(!k) return; const e=edited[k]; if(e){ if("c" in e) el.checked=e.c; else el.value=e.v; if(el.tagName==="SELECT") el.dataset.dirty="1"; } if(k===focusKey){ el.focus(); try{ if(sel) el.setSelectionRange(sel[0],sel[1]); }catch{} } });
   window.__mountDNA&&window.__mountDNA();
   if(S.view==="event"&&S.etab==="design") refreshPoster();
+  if(S.view==="issue"&&window.__flyer) window.__flyer.fitAll();
   renderDrawer(); refreshProfiles(); purgeOld();
 }
 function fieldKey(el){ if(el.type==="file"||el.type==="search"&&false) return null; if(el.id) return "#"+el.id; const f=el.closest("form"); const ds=el.dataset; const tag=Object.keys(ds).filter(k=>k!=="dirty").map(k=>k+"="+ds[k]).join("&"); if(tag) return "@"+tag; if(f&&el.name) return (f.id||f.className+":"+Object.values(f.dataset).join(","))+"/"+el.name; return null; }
@@ -443,6 +444,56 @@ function composeText(){
   const head=issueHeader(st).trim(), foot=issueFooter(st).trim();
   let t=head; if(parts.length) t+=(t?"\n":"")+parts.join("\n\n"); if(foot) t+=(t?"\n\n":"")+"━━━━━━━━━━\n"+foot; return t;
 }
+// The flyer: the same issue on one A4 page with tap-to-open items (drawn and exported by flyer.js).
+// Every fixed word on the flyer comes from FLY_T, so a flyer is all English or all Hebrew. Item titles and descriptions stay as typed.
+const FLY_T = {
+  en:{loc:"en-GB", sec:{soon:"Coming up next week",events:"Events",opps:"Opportunities",science:"Science & industry",resources:"Resources"},
+    kind:{fund:"Funding & scholarships",jobs:"Jobs & programs"}, lvl:{bsc:"Bachelor's",msc:"Master's",phd:"PhD"}, all:"All levels", and:" & ",
+    cta:{event:"Register",funding:"Apply",job:"Apply",scholarship:"Apply",opportunity:"Apply",research:"Read",industry:"Read",tool:"Open"},
+    by:"Apply by ", online:"Online", israel:"Israel", abroad:"Abroad",
+    ui:{issue:"Issue",org:"Nucleate Technion",thisWeek:"This week",tap:"Tap any item to open it",past:"Past issues",suggest:"Suggest something",join:"Join the WhatsApp group",empty:"Nothing in this issue yet."}},
+  he:{loc:"he-IL", sec:{soon:"בשבוע הקרוב",events:"אירועים",opps:"הזדמנויות",science:"מדע ותעשייה",resources:"כלים ומשאבים"},
+    kind:{fund:"מימון ומלגות",jobs:"משרות ותוכניות"}, lvl:{bsc:"תואר ראשון",msc:"תואר שני",phd:"דוקטורט"}, all:"לכל התארים", and:" ו",
+    cta:{event:"להרשמה",funding:"להגשה",job:"להגשה",scholarship:"להגשה",opportunity:"להגשה",research:"לקריאה",industry:"לקריאה",tool:"לפתיחה"},
+    by:"הגשה עד ", online:"אונליין", israel:"בארץ", abroad:"בחו״ל",
+    ui:{issue:"גיליון",org:"נוקלייאט טכניון",thisWeek:"השבוע",tap:"לחצו על פריט כדי לפתוח אותו",past:"גיליונות קודמים",suggest:"הציעו תוכן",join:"הצטרפו לקבוצת הוואטסאפ",empty:"אין עדיין פריטים בגיליון."}},
+};
+const clip = (t,n) => { t=String(t||"").replace(/\s+/g," ").trim(); return t.length>n? t.slice(0,n-1).replace(/\s+\S*$/,"").trim()+"…" : t; };
+const waLinks = t => String(t||"").match(/https:\/\/chat\.whatsapp\.com\/[^\s]+/g)||[];
+// The group link on the flyer: the one saved for the flyer, otherwise the last group link in the closing text.
+const flyerJoin = st => (st.flyerJoin||"").trim() || waLinks(issueFooter(st)).pop() || waLinks(DEFAULT_FOOTER).pop();
+const flyPref = (k,def) => { try{ return localStorage.getItem(k)||def; }catch{ return def; } };
+const flyerLang = () => flyPref("flyerLang","en")==="he"? "he" : "en";
+function flyerItem(i, big, T){ const d=parseD(i.date||i.deadline); const where=i.city||i.location; const f=(x,o)=>x.toLocaleDateString(T.loc,o);
+  return {title:clip(i.title,110), url:safeUrl(i.url), cta:T.cta[i.type]||T.cta.tool,
+    desc: big? clip(i.summary||i.why,220) : "",
+    when: i.date? f(parseD(i.date),{weekday:"short",day:"numeric",month:"short"}) : "", where: where? clip(where,40) : (i.online? T.online : ""),
+    deadline: i.deadline&&daysTo(i.deadline)>=0? T.by+f(parseD(i.deadline),{day:"numeric",month:"short"}) : "",
+    tags:[i.region==="abroad"?T.abroad:i.region==="israel"?T.israel:""].filter(Boolean),
+    day: d? String(d.getDate()) : "", mon: d? f(d,{month:"short"}) : ""}; }
+function flyerData(lang){
+  const L=lang||flyerLang(); const T=FLY_T[L]; const st=settings(); const secs=issueItems(); const site=new URL("public.html",location.href).href; const FEAT=["soon","events"];
+  const lvlName=k=>{ if(!k) return T.all; const p=k.split("+").map(x=>T.lvl[x]||x); return p.length<2? p[0] : p.slice(0,-1).join(", ")+T.and+p[p.length-1]; };
+  return {lang:L, ui:T.ui, title:"Nucletter", issue:st.nextIssue, date:new Date().toLocaleDateString(T.loc,{day:"numeric",month:"long",year:"numeric"}), featured:FEAT,
+    // Same sections and groups as the WhatsApp text (composeText).
+    sections:SECTIONS.map(s=>{ const its=secs[s.key]; const gs=s.key==="opps"? oppGroups(its) : [{label:"",items:its}];
+      return {key:s.key, title:T.sec[s.key], groups:gs.map(g=>({kind:g.kindLabel? T.kind[g.key.split("|")[0]] : "", label:g.label? lvlName(g.key.split("|").pop()) : "", items:g.items.map(i=>flyerItem(i,FEAT.includes(s.key),T))}))}; }),
+    links:{join:flyerJoin(st), site, suggest:site+"#suggest"}};
+}
+let flyerBusy=false, flyerCache=null;
+async function flyerExport(kind){
+  if(!window.__flyer){ toast("The flyer file (flyer.js) didn't load. Hard-refresh the page."); return; }
+  if(flyerBusy) return; const d=flyerData(); const key=kind+"|"+JSON.stringify(d);
+  const share=f=>navigator.share({files:[f],title:`${d.title} #${d.issue}`});
+  if(kind==="share"&&flyerCache&&flyerCache.key===key){ try{ await share(flyerCache.file); }catch(e){ if(e.name!=="AbortError") toast("Couldn't open sharing. Use Download PDF instead."); } return; }
+  flyerBusy=true; document.querySelectorAll("[data-act^='flyer-']").forEach(b=>b.disabled=true); toast("Making the flyer…");
+  try{
+    const f= kind==="png"? await window.__flyer.pngBlob(d) : await window.__flyer.pdfBlob(d);
+    if(kind==="share"){ flyerCache={key,file:f}; try{ await share(f); }catch(e){ if(e.name==="NotAllowedError") toast("The flyer is ready. Tap Share again to send it."); else if(e.name!=="AbortError") toast("Couldn't open sharing. Use Download PDF instead."); } }
+    else { window.__flyer.download(f); toast(kind==="png"?"Image downloaded. Links in an image can't be tapped, so send the PDF when links matter.":"PDF downloaded. Send it to the group as a document so the links stay clickable."); }
+  }catch(e){ console.error(e); toast(String(e&&e.message||"Couldn't make the flyer.")); }
+  finally{ flyerBusy=false; document.querySelectorAll("[data-act^='flyer-']").forEach(b=>b.disabled=false); }
+}
 function waHtml(t){ return esc(t).replace(/\*([^*\n]+)\*/g,"<b>$1</b>").replace(/(^|[\s(])_([^_\n]+)_/g,"$1<i>$2</i>"); }
 function hfBox(k,label,val,custom,rows){ const ad=isAdmin();
   return `<div class="sec"><div class="sec-h"><h3>${label}</h3><span class="eyebrow">${custom?"edited for this issue":"from the template"}</span></div>
@@ -458,9 +509,16 @@ function vIssue(){
       ${secs[s.key].length? (s.key==="opps"?oppGroups(secs[s.key]):[{key:"",label:"",items:secs[s.key]}]).map(g=>(g.kindLabel?`<div class="kindh">${esc(g.kindLabel)}</div>`:"")+(g.label?`<div class="lvlh">🎓 ${esc(g.label)}</div>`:"")+g.items.map((i,ix)=>`<div class="mini"><span class="dot" style="color:${tcol(i.type)}"></span><span class="t" dir="auto">${esc(i.title)}</span>${s.key==="opps"?`<span class="lvls">${LEVELS.map(([k,l])=>`<button class="lv" type="button" data-lvl="${esc(i.id)}:${k}" aria-pressed="${lvls(i).includes(k)}" title="${l}" ${S.canWrite?"":"disabled"}>${l[0]==="P"?"P":l[0]}</button>`).join("")}</span>`:""}${S.canWrite?`<button class="btn sm ghost" data-move="${esc(i.id)}" data-sec="${s.key}" data-grp="${esc(g.key)}" data-dir="-1" aria-label="Move up" ${ix===0?"disabled":""}>↑</button><button class="btn sm ghost" data-move="${esc(i.id)}" data-sec="${s.key}" data-grp="${esc(g.key)}" data-dir="1" aria-label="Move down" ${ix===g.items.length-1?"disabled":""}>↓</button>`:""}<button class="btn sm" data-open="${esc(i.id)}">Edit</button></div>`).join("")).join("") : `<div class="colempty">No items. Move cards to "In this issue" on the pipeline.</div>`}
     </div>`).join("")}
     ${hfBox("footer","Closing (footer)",issueFooter(st),!!(st.draftFooter||"").trim(),9)}</div>`;
-  const right=`<div><div class="phone"><div class="eyebrow" style="margin-bottom:8px">WhatsApp preview</div><div class="bubble" dir="auto">${waHtml(composeText())}</div></div>
-    <div class="toolbar" style="margin-top:12px"><button class="btn pri" data-act="copy-issue" ${total?"":"disabled"}>Copy for WhatsApp</button>${isAdmin()?`<button class="btn" data-act="send-issue" ${total?"":"disabled"}>Mark issue #${st.nextIssue} as sent</button>`:`<span class="hint">An admin sends the issue.</span>`}</div><div id="sendConfirm"></div></div>`;
-  return `<h2>Issue #${st.nextIssue}</h2><p class="sub">${plural(total,"item")} · ${composeText().length.toLocaleString()} characters. The text uses WhatsApp formatting, so it pastes straight into the group.</p><div class="issue-grid">${left}${right}</div>`;
+  const fmt=S.ifmt||"flyer"; const sendBtn=isAdmin()?`<button class="btn" data-act="send-issue" ${total?"":"disabled"}>Mark issue #${st.nextIssue} as sent</button>`:`<span class="hint">An admin sends the issue.</span>`;
+  const tabs=`<div class="seg" role="tablist" style="margin-bottom:10px">${[["flyer","Flyer (PDF)"],["wa","WhatsApp text"]].map(([k,l])=>`<button role="tab" aria-selected="${fmt===k}" data-ifmt="${k}">${l}</button>`).join("")}</div>`;
+  const right= fmt==="flyer"
+    ? `<div>${tabs}<div class="toolbar" style="margin:0 0 10px;gap:10px;flex-wrap:wrap"><div class="seg" role="tablist" aria-label="Flyer language">${[["en","English"],["he","עברית"]].map(([k,l])=>`<button role="tab" aria-selected="${flyerLang()===k}" data-flang="${k}">${l}</button>`).join("")}</div></div>${window.__flyer?`<div class="nlf-scroll"><div class="nlf-prev" id="flyerPrev">${window.__flyer.html(flyerData())}</div></div>`:`<div class="empty"><b>The flyer didn't load</b>Hard-refresh the page (Cmd+Shift+R).</div>`}
+    <div class="toolbar" style="margin-top:12px"><button class="btn pri" data-act="flyer-pdf" ${total?"":"disabled"}>Download PDF</button>${window.__flyer&&window.__flyer.canShareFiles()?`<button class="btn" data-act="flyer-share" ${total?"":"disabled"}>Share PDF</button>`:""}<button class="btn ghost" data-act="flyer-png" ${total?"":"disabled"}>Download image</button>${sendBtn}</div>
+    <div class="hint" style="margin-top:6px">Send the PDF to the group: every card and button in it opens its link. Links in the image version can't be tapped.</div>
+    ${isAdmin()?`<div class="sec" style="margin-top:12px"><label class="f">WhatsApp group link on the flyer<input id="flyJoin" type="url" dir="ltr" placeholder="https://chat.whatsapp.com/…" value="${esc((st.flyerJoin||"").trim()||flyerJoin(st))}"></label><div class="toolbar" style="margin:8px 0 0"><button class="btn sm" data-act="fly-join-save">Save link</button><span class="hint">Used by the "Join the WhatsApp group" button on every flyer.</span></div></div>`:""}<div id="sendConfirm"></div></div>`
+    : `<div>${tabs}<div class="phone"><div class="eyebrow" style="margin-bottom:8px">WhatsApp preview</div><div class="bubble" dir="auto">${waHtml(composeText())}</div></div>
+    <div class="toolbar" style="margin-top:12px"><button class="btn pri" data-act="copy-issue" ${total?"":"disabled"}>Copy for WhatsApp</button>${sendBtn}</div><div id="sendConfirm"></div></div>`;
+  return `<h2>Issue #${st.nextIssue}</h2><p class="sub">${plural(total,"item")}. ${fmt==="flyer"?"Events get the most room; everything else is grouped below, the same way as the WhatsApp text. Choose English or Hebrew for the flyer's headings and buttons; item titles and descriptions appear as they were typed.":`${composeText().length.toLocaleString()} characters. The text uses WhatsApp formatting, so it pastes straight into the group.`}</p><div class="issue-grid">${left}${right}</div>`;
 }
 
 function vSources(){
@@ -1140,7 +1198,7 @@ async function importBackup(file){ let data; try{ data=JSON.parse(await file.tex
 document.addEventListener("click", async e=>{
   const mb=e.target.closest("[data-menu]"); if(mb){ const m=$("#menu-"+mb.dataset.menu); const open=m.hidden; closeMenus(); m.hidden=!open; mb.setAttribute("aria-expanded",String(open)); if(open) m.querySelector("button,a")?.focus(); return; }
   if(!e.target.closest(".menu")) closeMenus(); else setTimeout(closeMenus,0);
-  const t=e.target.closest("[data-act],[data-open],[data-meet],[data-plan],[data-task],[data-contact],[data-vote],[data-next],[data-pnext],[data-check],[data-delsrc],[data-move],[data-copyissue],[data-cal],[data-day],[data-done],[data-tf],[data-rsvp],[data-pstage],[data-ck],[data-ckdel],[data-mention],[data-restore],[data-purge],[data-sugg-ok],[data-lvl],[data-sugg-no],[data-unskip],[data-ppid],[data-itk],[data-dzset],[data-etab],[data-etf],[data-evstage],[data-tplapply],[data-roledel],[data-buddel],[data-guestdel],[data-rundel]");
+  const t=e.target.closest("[data-act],[data-open],[data-meet],[data-plan],[data-task],[data-contact],[data-vote],[data-next],[data-pnext],[data-check],[data-delsrc],[data-move],[data-copyissue],[data-cal],[data-day],[data-done],[data-tf],[data-rsvp],[data-pstage],[data-ck],[data-ckdel],[data-mention],[data-restore],[data-purge],[data-sugg-ok],[data-lvl],[data-sugg-no],[data-unskip],[data-ppid],[data-itk],[data-ifmt],[data-flang],[data-dzset],[data-etab],[data-etf],[data-evstage],[data-tplapply],[data-roledel],[data-buddel],[data-guestdel],[data-rundel]");
   if(!t){ if(e.target.classList.contains("scrim")) closeDrawer(); return; }
   const ds=t.dataset;
   if(ds.ppid){ const box=t.closest(".ppick"); const cur=pickVal(box); const next=cur.includes(ds.ppid)?cur.filter(x=>x!==ds.ppid):[...cur,ds.ppid]; pickSet(box,next); box.dataset.dirty="1"; if(box.dataset.ppsave) savePick(box,box.dataset.ppsave,next,cur); return; }
@@ -1161,6 +1219,8 @@ document.addEventListener("click", async e=>{
   if(ds.etab){ e.preventDefault(); S.etab=ds.etab; render(); window.scrollTo(0,0); return; }
   if(ds.etf){ S.etf=ds.etf; render(); return; }
   if(ds.itk){ S.itk=ds.itk; render(); return; }
+  if(ds.ifmt){ S.ifmt=ds.ifmt; render(); return; }
+  if(ds.flang){ try{ localStorage.setItem("flyerLang",ds.flang); }catch{} render(); return; }
   if(ds.dzset){ const p=S.plans.find(x=>x.id===S.eventId); const [k,v]=ds.dzset.split(":"); designState(p)[k]=v; render(); return; }
   const EP=()=>S.plans.find(x=>x.id===S.eventId);
   if(ds.evstage){ const p=EP(); if(p&&p.stage!==ds.evstage) evUpdate(p,{stage:ds.evstage},`moved event to ${PSTAGE[ds.evstage]}:`); return; }
@@ -1216,6 +1276,10 @@ document.addEventListener("click", async e=>{
   else if(a==="rm-no"){ S.confirmRemove=null; render(); }
   else if(a==="rm-yes"){ const em=ds.email; S.confirmRemove=null; if(await saveAccess(accessList("admins").filter(e=>e!==em),accessList("members").filter(e=>e!==em))){ logAct("removed from the team:",em); toast(`${em} no longer has access.`); } }
   else if(a==="copy-issue") copyText(composeText());
+  else if(a==="fly-join-save"){ const v=($("#flyJoin")||{}).value?.trim()||""; if(v&&!/^https:\/\/chat\.whatsapp\.com\/\S+$/.test(v)){ toast("That isn't a WhatsApp group link. It should start with https://chat.whatsapp.com/"); return; } await saveSettings({flyerJoin:v}); toast(v?"Saved. New flyers use this group link.":"Cleared. Flyers use the link in the closing text."); }
+  else if(a==="flyer-pdf") flyerExport("pdf");
+  else if(a==="flyer-png") flyerExport("png");
+  else if(a==="flyer-share") flyerExport("share");
   else if(a==="republish"){ republishAll(); }
   else if(a==="send-issue"){ const n=settings().nextIssue; $("#sendConfirm").innerHTML=`<div class="confirm">Mark issue #${n} as sent? Its ${A("items").filter(i=>i.status==="issue").length} items move to the Archive, and the site automatically adds the issue to the <a href="public.html" target="_blank" rel="noopener">public page</a> (Past issues and Coming up). Nothing is posted to WhatsApp; you paste it there yourself. Recurring items come back for next time. <button class="btn sm pri" data-act="send-yes">Yes, mark sent</button><button class="btn sm" data-act="send-no">Not yet</button></div>`; }
   else if(a==="send-yes") sendIssue();
